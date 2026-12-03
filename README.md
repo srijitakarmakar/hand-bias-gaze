@@ -104,7 +104,7 @@ a model evaluated on GWI with all the tests of the paper, see [`data/README.md`]
 | Path | Contents |
 |---|---|
 | `paper/main/`, `paper/supp/` | one folder per figure and table (Figs. 1-6, S1-S14; Tables 1-2, S1-S18): code, data, README |
-| `paper/README.md` | index of all figures and tables, how each was verified, provenance notes |
+| `paper/README.md` | index of all figures and tables, and how to rebuild them (every table and Figs. 4, 5, S4, S5 rebuild from this repository) |
 | `pipeline/1_masks_and_annotations/` | hand, object and person masks for the GWI photographs |
 | `pipeline/2_image_manipulations/` | erasure, controls, hand relocation, object substitution, salience |
 | `pipeline/3_model_inference/` | the ten models on every image set |
@@ -116,25 +116,6 @@ a model evaluated on GWI with all the tests of the paper, see [`data/README.md`]
 | `tools/handbias_check/` | hand-bias test for any gaze model on any images |
 | `data/human/` | human click data of both studies (lab and online), with a column guide |
 | `data/` | what is released and what is held out |
-
-## Reproducing the paper's numbers
-
-Every table rebuilds from the CSV files in this repository, on a laptop (no GPU, no downloads):
-
-```bash
-conda env create -f environments/conda_analysis.yml && conda activate analysis
-cd paper/main/tab1_hand_bias && python code/make_table.py      # prints Table 1; the same works in every tab* folder
-```
-
-Figs. 4, 5, S4 and S5 also redraw from the repository (`bash paper/main/fig4_gradient_hand/reproduce.sh`). The other figures
-show GWI photographs or model heatmaps, which are not in this repository.
-
-To re-run the whole analysis from the images (model inference, image edits, statistics), the scripts are in `pipeline/`
-(`pipeline/README.md` lists every stage in order), with the model repositories in `third_party/` (`third_party/README.md`)
-and the environments in `environments/`. Running them on GWI needs the photographs, which are held out
-([`data/README.md`](data/README.md)); the GazeFollow parts run on GazeFollow itself. Scripts are run from the repository root;
-shell scripts use `$HANDBIAS_ROOT` (default: the current directory) and `$CONDA_ENVS`. Point measures use the center of the
-highest-valued heatmap cell for every model (Supplementary Sec. C).
 
 ## Retraining without hand-target images
 
