@@ -114,6 +114,7 @@ a model evaluated on GWI with all the tests of the paper, see [`data/README.md`]
 | `environments/` | the conda / pip environments we used |
 | `third_party/` | the model repositories and commits we used |
 | `tools/handbias_check/` | hand-bias test for any gaze model on any images |
+| `data/human/` | human click data of both studies (lab and online), with a column guide |
 | `data/` | what is released and what is held out |
 
 ## Quick start (no GPU, no data download)
@@ -146,9 +147,9 @@ code; only the training data change.
 
 ## Human data
 
-The click data of both human studies (lab, n = 50; online, n = 175) are in
-[`paper/supp/tabS01_human_judgments/data/`](paper/supp/tabS01_human_judgments/data/), in de-identified form:
-[`human_pooled_clicks.csv`](paper/supp/tabS01_human_judgments/data/human_pooled_clicks.csv) has every click of both studies
+The click data of both human studies (lab, n = 50; online, n = 175) are in [`data/human/`](data/human/), in de-identified
+form, with a description of every column in [`data/human/README.md`](data/human/README.md).
+[`human_pooled_clicks.csv`](data/human/human_pooled_clicks.csv) has every click of both studies
 (5,850; image, condition, x, y in pixels, and whether it fell on the hand or the target); the per-study files add the region
 of every click, and `human_online_demographics.csv` the age, sex and country of the online participants. The clicks are scored
 against the target and object boxes in [`annotations/`](annotations/) and the detected hand boxes in

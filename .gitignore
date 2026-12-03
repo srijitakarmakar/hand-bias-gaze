@@ -5,6 +5,7 @@ __pycache__/
 # data release and third-party code live here but are not part of the repository
 data/*
 !data/README.md
+!data/human/
 third_party/*
 !third_party/README.md
 /hf_cache/
