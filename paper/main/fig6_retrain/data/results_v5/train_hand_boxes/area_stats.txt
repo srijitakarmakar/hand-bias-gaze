@@ -1,0 +1,8 @@
+Subset: single-person GazeFollow train, inout==1; N = 102886
+hand visible: 42837 (41.6%)
+P(target in hand | visible) = 19.5% (8367)
+boxes: 64686; per-box area / image: mean 1.63%, median 1.28%
+all hand boxes per image (union) / image: mean 2.49%, median 1.89%
+ratio P(in hand|visible) / mean union area = 7.8x
+ratio vs per-box mean = 12.0x
+hands per visible image: {1: 25559, 2: 13430, 3: 3125, 4: 723}

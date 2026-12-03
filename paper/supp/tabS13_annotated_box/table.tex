@@ -1,0 +1,25 @@
+% Table S13. Tables 1 and 2 with the annotated hand-object box
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-annot).
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l ccc cc c}
+\toprule
+& \multicolumn{3}{c}{Originals} & \multicolumn{3}{c}{Erasure} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Model & all & held & empty & Rep. & Erased & $q$ \\
+\midrule
+Gaze-LLE     & 65 & 77 & 54 & 62 & \textbf{33} & $<$.001 \\
+ViTGaze      & 38 & 50 & 27 & 37 & \textbf{13} & .001 \\
+Chong        & 33 & 35 & 31 & 31 & \textbf{8}  & .001 \\
+Sharingan    & 29 & 31 & 27 & 29 & \textbf{6}  & .001 \\
+GazeAnywhere & 27 & 35 & 19 & 21 & 17 & .83 \\
+PAGE ViT-S   & 15 & 23 & 8  & 15 & 8  & .17 \\
+PAGE ViT-H+  & 15 & 27 & 4  & 17 & 8  & .10 \\
+PAGE ViT-B   & 6  & 12 & 0  & 4  & 4  & 1.00 \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Tables~\ref{tab:bias} and~\ref{tab:erasure} with the annotated hand--object box} (point measure, \%). $q$: re-pasted vs.\ erased, exact McNemar, Benjamini--Hochberg across the gaze models. Sorted by the \emph{all} column.}
+\label{tab:supp-annot}
+\end{table}

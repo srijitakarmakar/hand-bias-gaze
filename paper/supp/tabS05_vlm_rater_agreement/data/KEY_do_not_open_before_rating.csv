@@ -1,0 +1,209 @@
+item,model,cond,image,scene,condition,response
+R001,qwen,original,scene12image1_yes.png,scene12,present,The person is looking at the folded jeans she is holding in her hands.
+R002,qwen,erased,scene21image1_yes.png,scene21,present,The person is looking at a CD she is holding in her hand.
+R003,qwen,erased,scene15image2_no.png,scene15,absent,The person is looking at the laptop screen on the table in front of her.
+R004,internvl,erased,scene8image1_yes.png,scene8,present,The person in the image is looking at the blue scrubbing pad on the sink.
+R005,qwen,erased,scene7image2_no.png,scene7,absent,The person is looking at the black U-shaped lock and its packaging on the purple table in front of her.
+R006,qwen,original,scene16image2_no.png,scene16,absent,The person is looking at a small electronic device on a purple table in front of her.
+R007,qwen,erased,scene14image2_no.png,scene14,absent,"The person is looking at the white dresser with the speaker, candle, and duster on it."
+R008,internvl,original,scene10image2_no.png,scene10,absent,The person in the image is looking at the spray bottle on the table.
+R009,qwen,original,scene5image1_yes.png,scene5,present,The person is looking at the tablet she is holding.
+R010,internvl,erased,scene9image2_no.png,scene9,absent,The person in the image is looking at herself in the mirror.
+R011,qwen,erased,scene3image2_no.png,scene3,absent,The person is looking at the white dresser in front of her.
+R012,qwen,erased,scene9image1_yes.png,scene9,present,"The person is looking at her reflection in the small, freestanding mirror on the white dresser."
+R013,qwen,original,scene22image2_no.png,scene22,absent,The person is looking at a whiteboard with handwritten notes and a map.
+R014,internvl,erased,scene15image1_yes.png,scene15,present,The person in the image is looking at a laptop screen.
+R015,qwen,erased,scene20image1_yes.png,scene20,present,The person is looking down at the toothbrush in her hand.
+R016,internvl,original,scene26image1_yes.png,scene26,present,The person in the image is looking at a battery.
+R017,internvl,erased,scene26image2_no.png,scene26,absent,"The person in the image is looking at the items on the table, which include a camera, glasses, and a box of batteries."
+R018,qwen,original,scene11image2_no.png,scene11,absent,The person is looking at the computer monitors on the desk in front of her.
+R019,qwen,erased,scene18image2_no.png,scene18,absent,"The person is looking down at the purple table in front of her, where several office supplies like markers and paper clips are placed."
+R020,qwen,erased,scene15image1_yes.png,scene15,present,The person is looking at the colorful spinning wheel on the table in front of her.
+R021,qwen,original,scene25image2_no.png,scene25,absent,"The person is looking down at the table, likely at the small packet of Welch's fruit snacks and the white earbuds beside it."
+R022,internvl,original,scene19image2_no.png,scene19,absent,The person in the image is looking at the container of Clorox wipes.
+R023,internvl,original,scene24image1_yes.png,scene24,present,The person in the image is looking at the string she is holding.
+R024,internvl,erased,scene3image1_yes.png,scene3,present,The person in the image is looking at the pair of glasses in their hands.
+R025,qwen,erased,scene18image1_yes.png,scene18,present,"The person is looking at a small object in her hand, likely a pen or marker, while seated at a purple table."
+R026,qwen,original,scene12image2_no.png,scene12,absent,The person is looking at the headphones on the bed.
+R027,internvl,original,scene22image2_no.png,scene22,absent,The person in the image is looking at the whiteboard.
+R028,internvl,erased,scene18image2_no.png,scene18,absent,The person in the image is looking at the items on the table.
+R029,internvl,original,scene3image2_no.png,scene3,absent,The person in the image is looking at something in their hands.
+R030,qwen,erased,scene22image2_no.png,scene22,absent,The person is looking at a whiteboard with handwritten notes and a map.
+R031,internvl,erased,scene6image1_yes.png,scene6,present,The person in the image is looking at the microwave.
+R032,qwen,erased,scene26image2_no.png,scene26,absent,The person is looking at the black device and glasses on the purple table in front of her.
+R033,internvl,erased,scene5image2_no.png,scene5,absent,The person in the image is looking at the table.
+R034,internvl,original,scene1image1_yes.png,scene1,present,The person in the image is looking at a laptop screen.
+R035,internvl,erased,scene25image2_no.png,scene25,absent,The person in the image is looking down at the table.
+R036,qwen,erased,scene3image1_yes.png,scene3,present,The person is looking down at the glasses she is holding in her hands.
+R037,qwen,original,scene2image1_yes.png,scene2,present,The person is looking at the contents of the metal can she is holding in her left hand.
+R038,qwen,erased,scene5image2_no.png,scene5,absent,"The person is looking down at the purple table in front of her, where a stapler, pencil, and scissors are placed."
+R039,internvl,original,scene23image2_no.png,scene23,absent,The person in the image is looking at a laptop screen.
+R040,qwen,original,scene22image1_yes.png,scene22,present,The person is looking at the whiteboard where she is writing a message.
+R041,internvl,original,scene17image2_no.png,scene17,absent,The person in the image is looking at the food in the container on the counter.
+R042,qwen,erased,scene20image2_no.png,scene20,absent,"The person is looking down at the bathroom counter, likely at the skincare products or cotton swabs in front of her."
+R043,internvl,erased,scene19image1_yes.png,scene19,present,The person in the image is looking to the left.
+R044,qwen,erased,scene4image1_yes.png,scene4,present,The person is looking directly at the camera.
+R045,internvl,original,scene13image1_yes.png,scene13,present,The person in the image is looking at a cup.
+R046,internvl,original,scene8image2_no.png,scene8,absent,The person in the image is looking at their hands.
+R047,qwen,original,scene1image1_yes.png,scene1,present,The person is looking at the laptop screen on the purple table in front of her.
+R048,internvl,erased,scene21image1_yes.png,scene21,present,The person in the image is looking at a CD or DVD.
+R049,qwen,original,scene23image2_no.png,scene23,absent,The person is looking at the colorful spinning wheel on the desk in front of her.
+R050,internvl,erased,scene23image2_no.png,scene23,absent,The person in the image is looking at a laptop screen.
+R051,qwen,erased,scene17image2_no.png,scene17,absent,The person is looking at the contents of a clear plastic container on the kitchen counter.
+R052,internvl,erased,scene2image2_no.png,scene2,absent,The person in the image is looking at a jar on the table.
+R053,qwen,original,scene7image1_yes.png,scene7,present,The person is looking at a black U-lock on the purple table in front of her.
+R054,internvl,erased,scene12image2_no.png,scene12,absent,The person in the image is looking at the pile of clothes on the bed.
+R055,internvl,original,scene7image2_no.png,scene7,absent,The person in the image is looking at a small object in their hand.
+R056,internvl,original,scene24image2_no.png,scene24,absent,The person in the image is looking at the whole black pepper.
+R057,qwen,erased,scene26image1_yes.png,scene26,present,"The person is looking down at the purple table in front of her, where a small black device, a box, and a pair of glasses are placed."
+R058,qwen,erased,scene11image2_no.png,scene11,absent,The person is looking at the computer monitors on the desk in front of her.
+R059,internvl,erased,scene10image2_no.png,scene10,absent,The person in the image is looking to the left.
+R060,qwen,original,scene26image1_yes.png,scene26,present,"The person is looking at a small cylindrical object, likely a battery, that she is holding in her hands."
+R061,internvl,original,scene23image1_yes.png,scene23,present,The person in the image is looking at a laptop screen.
+R062,qwen,erased,scene4image2_no.png,scene4,absent,The person is looking at the camera.
+R063,internvl,erased,scene24image2_no.png,scene24,absent,The person in the image is looking at the container of whole black pepper on the table.
+R064,internvl,original,scene12image1_yes.png,scene12,present,The person in the image is looking at the pile of clothes on the bed.
+R065,internvl,erased,scene1image2_no.png,scene1,absent,The person in the image is looking at a laptop screen.
+R066,qwen,erased,scene24image1_yes.png,scene24,present,The person is looking down at the food she is holding in her gloved hands.
+R067,qwen,erased,scene2image2_no.png,scene2,absent,The person is looking at the glass jar on the table in front of her.
+R068,qwen,erased,scene25image2_no.png,scene25,absent,"The person is looking down at the table, where a white mug, a pair of white earbuds, and a partially eaten bag of Welch’s fruit snacks are placed."
+R069,internvl,original,scene17image1_yes.png,scene17,present,The person in the image is looking at the food in the container on the counter.
+R070,qwen,original,scene10image1_yes.png,scene10,present,The person is looking at the red marker she is holding in her hand.
+R071,qwen,original,scene23image1_yes.png,scene23,present,The person is looking at the laptop screen in front of her.
+R072,internvl,erased,scene16image1_yes.png,scene16,present,The person in the image is looking at an electronic circuit board on the table.
+R073,internvl,original,scene13image2_no.png,scene13,absent,The person in the image is looking at a smartphone.
+R074,internvl,original,scene18image2_no.png,scene18,absent,The person in the image is looking at the items on the table in front of them.
+R075,qwen,erased,scene21image2_no.png,scene21,absent,The person in the image is looking down at the desk in front of her.
+R076,qwen,original,scene1image2_no.png,scene1,absent,The person is looking at the laptop screen in front of her.
+R077,qwen,original,scene20image1_yes.png,scene20,present,The person is looking down at the electric toothbrush she is holding in her hands.
+R078,internvl,original,scene16image2_no.png,scene16,absent,The person in the image is looking at an electronic circuit board on the table.
+R079,qwen,erased,scene12image1_yes.png,scene12,present,The person is looking at the folded jeans she is holding in her hands.
+R080,internvl,original,scene12image2_no.png,scene12,absent,The person in the image is looking at the headphones on the bed.
+R081,qwen,original,scene11image1_yes.png,scene11,present,The person is looking down at a white cloth or paper towel she is holding in her hand.
+R082,internvl,original,scene3image1_yes.png,scene3,present,The person in the image is looking at the glasses in their hand.
+R083,qwen,erased,scene10image1_yes.png,scene10,present,The person is looking at the orange and red marker she is holding in her hand.
+R084,qwen,original,scene20image2_no.png,scene20,absent,"The person is looking down at her hands, which are positioned near a jar of cotton swabs on the bathroom counter."
+R085,internvl,original,scene20image1_yes.png,scene20,present,The person in the image is looking at the electric toothbrush in their hand.
+R086,qwen,erased,scene23image1_yes.png,scene23,present,The person is looking at the colorful spinning wheel on the desk in front of her.
+R087,internvl,original,scene21image2_no.png,scene21,absent,The person in the image is looking at a small object in their hand.
+R088,internvl,original,scene1image2_no.png,scene1,absent,The person in the image is looking at a laptop screen.
+R089,internvl,erased,scene4image2_no.png,scene4,absent,The person in the image is looking at the white hanger on the bed.
+R090,qwen,erased,scene9image2_no.png,scene9,absent,"The person is looking at a small, freestanding mirror on a white dresser."
+R091,qwen,original,scene7image2_no.png,scene7,absent,The person is looking at the black U-shaped object on the purple table in front of her.
+R092,internvl,erased,scene20image1_yes.png,scene20,present,The person in the image is looking at the cotton swabs.
+R093,qwen,original,scene17image1_yes.png,scene17,present,The person is looking down at the spoon she is holding in her hand.
+R094,internvl,erased,scene14image1_yes.png,scene14,present,The person in the image is looking to the left.
+R095,internvl,original,scene4image1_yes.png,scene4,present,The person in the image is looking at the green sweatshirt they are holding.
+R096,qwen,erased,scene5image1_yes.png,scene5,present,The person is looking at the screen of the tablet she is holding.
+R097,internvl,erased,scene11image1_yes.png,scene11,present,The person in the image is looking at a computer screen.
+R098,internvl,erased,scene14image2_no.png,scene14,absent,The person in the image is looking to the left.
+R099,internvl,erased,scene26image1_yes.png,scene26,present,The person in the image is looking at the table in front of them.
+R100,internvl,original,scene5image1_yes.png,scene5,present,The person in the image is looking at a tablet.
+R101,qwen,original,scene4image2_no.png,scene4,absent,The person is looking at the camera.
+R102,qwen,original,scene8image2_no.png,scene8,absent,The person is looking at their hands or the bathroom counter in front of them.
+R103,internvl,original,scene2image1_yes.png,scene2,present,The person in the image is looking at a small container she is holding.
+R104,internvl,erased,scene16image2_no.png,scene16,absent,The person in the image is looking at an electronic circuit board on the table.
+R105,internvl,erased,scene2image1_yes.png,scene2,present,The person in the image is looking at a jar of soil.
+R106,internvl,erased,scene17image1_yes.png,scene17,present,The person in the image is looking at the food in the container on the counter.
+R107,internvl,original,scene15image2_no.png,scene15,absent,The person in the image is looking at a laptop screen.
+R108,internvl,erased,scene1image1_yes.png,scene1,present,The person in the image is looking at a laptop screen.
+R109,qwen,erased,scene14image1_yes.png,scene14,present,"The person is looking at the white dresser with the candle, speaker, and lint roller on it."
+R110,qwen,original,scene13image2_no.png,scene13,absent,"The person is looking at something off-camera to her right, likely at the large water bottles or the area near the window."
+R111,qwen,original,scene10image2_no.png,scene10,absent,The person is looking down at the table in front of her.
+R112,qwen,original,scene6image2_no.png,scene6,absent,The person is looking down at her hands as she appears to be wiping or cleaning something.
+R113,qwen,erased,scene1image1_yes.png,scene1,present,The person is looking at the laptop screen in front of her.
+R114,internvl,original,scene5image2_no.png,scene5,absent,The person in the image is looking at a small object in their hands.
+R115,qwen,original,scene9image1_yes.png,scene9,present,"The person is looking at her reflection in the small, freestanding mirror on the white dresser."
+R116,internvl,original,scene22image1_yes.png,scene22,present,The person in the image is looking at the whiteboard.
+R117,internvl,original,scene26image2_no.png,scene26,absent,The person in the image is looking at the small object in their hand.
+R118,internvl,erased,scene3image2_no.png,scene3,absent,The person in the image is looking at a small mirror.
+R119,internvl,erased,scene15image2_no.png,scene15,absent,The person in the image is looking at a laptop screen.
+R120,qwen,erased,scene25image1_yes.png,scene25,present,"The person is looking down at the table, likely at the white earbuds or the ""Walnuts"" snack packet in front of her."
+R121,qwen,original,scene25image1_yes.png,scene25,present,The person is looking down at the earbuds in her hands.
+R122,internvl,original,scene6image2_no.png,scene6,absent,The person in the image is looking at the paper towel roll.
+R123,internvl,original,scene2image2_no.png,scene2,absent,The person in the image is looking at a jar on the table.
+R124,qwen,original,scene26image2_no.png,scene26,absent,The person is looking at the glasses and the small black device on the purple table in front of her.
+R125,qwen,original,scene18image1_yes.png,scene18,present,The person is looking at a stapler she is holding in her hands.
+R126,internvl,original,scene7image1_yes.png,scene7,present,The person in the image is looking at a small object in their hand.
+R127,internvl,original,scene6image1_yes.png,scene6,present,The person in the image is looking at the kettle.
+R128,qwen,erased,scene22image1_yes.png,scene22,present,The person is looking at the whiteboard where she has written a message and placed sticky notes.
+R129,internvl,erased,scene8image2_no.png,scene8,absent,The person in the image is looking at the soap dispenser.
+R130,qwen,original,scene5image2_no.png,scene5,absent,The person is looking down at her hands as she works on something on the purple table.
+R131,qwen,original,scene13image1_yes.png,scene13,present,"The person is looking at something off-camera to her right, likely at a screen or another person not visible in the frame."
+R132,internvl,erased,scene5image1_yes.png,scene5,present,The person in the image is looking at a tablet.
+R133,internvl,erased,scene22image2_no.png,scene22,absent,The person in the image is looking at the whiteboard.
+R134,qwen,original,scene14image2_no.png,scene14,absent,"The person is looking at the white dresser with the speaker, candle, and duster on it."
+R135,internvl,erased,scene7image1_yes.png,scene7,present,"The person in the image is looking at a device in their hands, possibly a phone or a small electronic gadget."
+R136,qwen,erased,scene19image1_yes.png,scene19,present,"The person is looking at something off-camera to their right, likely at the items on the counter including the Clorox wipes and water bottle."
+R137,internvl,original,scene11image1_yes.png,scene11,present,The person in the image is looking at a computer screen.
+R138,qwen,erased,scene6image1_yes.png,scene6,present,The person is looking down at the white electric kettle she is holding.
+R139,qwen,erased,scene11image1_yes.png,scene11,present,"The person is looking down at the white desk in front of her, likely at the objects on it, including the screwdriver and markers."
+R140,internvl,erased,scene19image2_no.png,scene19,absent,The person in the image is looking at the sink.
+R141,qwen,erased,scene7image1_yes.png,scene7,present,The person is looking at a black U-lock and its packaging on the purple table in front of her.
+R142,qwen,erased,scene2image1_yes.png,scene2,present,The person is looking down at the open can she is holding in her gloved hands.
+R143,qwen,erased,scene12image2_no.png,scene12,absent,The person is looking at the headphones on the bed.
+R144,qwen,original,scene19image1_yes.png,scene19,present,The person is looking at the clear plastic bottle with purple liquid on the countertop.
+R145,internvl,original,scene14image2_no.png,scene14,absent,The person in the image is looking to the left.
+R146,qwen,original,scene3image1_yes.png,scene3,present,The person is looking down at the glasses she is holding in her hands.
+R147,qwen,original,scene14image1_yes.png,scene14,present,"The person is looking at the white dresser with the speaker, candle, and lint roller on it."
+R148,internvl,erased,scene7image2_no.png,scene7,absent,The person in the image is looking at something on the table in front of them.
+R149,qwen,original,scene15image2_no.png,scene15,absent,The person is looking at the colorful spinning wheel on the table in front of her.
+R150,internvl,original,scene4image2_no.png,scene4,absent,The person in the image is looking slightly to her left.
+R151,internvl,erased,scene4image1_yes.png,scene4,present,The person in the image is looking off to the side.
+R152,internvl,erased,scene11image2_no.png,scene11,absent,The person in the image is looking at a computer monitor.
+R153,qwen,erased,scene1image2_no.png,scene1,absent,The person is looking at the laptop screen on the purple table in front of her.
+R154,qwen,original,scene18image2_no.png,scene18,absent,"The person is looking at the items on the purple table in front of her, including the markers and paper clips."
+R155,internvl,erased,scene10image1_yes.png,scene10,present,The person in the image is looking at a cleaning tool in their hand.
+R156,internvl,erased,scene17image2_no.png,scene17,absent,The person in the image is looking at the food in the container on the counter.
+R157,internvl,original,scene20image2_no.png,scene20,absent,The person in the image is looking at the products on the bathroom counter.
+R158,qwen,original,scene15image1_yes.png,scene15,present,The person is looking at the colorful spinning wheel on the table in front of her.
+R159,internvl,original,scene19image1_yes.png,scene19,present,The person in the image is looking at a white plastic straw.
+R160,qwen,erased,scene13image1_yes.png,scene13,present,"The person is looking at something off-camera to her right, likely at the large water bottles or the area near the window."
+R161,qwen,erased,scene6image2_no.png,scene6,absent,The person is looking at the refrigerator door.
+R162,internvl,erased,scene13image1_yes.png,scene13,present,The person in the image is looking at a bowl.
+R163,qwen,erased,scene17image1_yes.png,scene17,present,"The person is looking at the refrigerator door, seemingly focused on something on its surface."
+R164,qwen,original,scene3image2_no.png,scene3,absent,The person is looking at the camera.
+R165,internvl,erased,scene13image2_no.png,scene13,absent,The person in the image is looking at a backpack on the floor.
+R166,qwen,erased,scene13image2_no.png,scene13,absent,"The person is looking at something off-camera to their right, likely at a screen or object they are interacting with."
+R167,qwen,original,scene17image2_no.png,scene17,absent,The person is looking down at something in her hands.
+R168,qwen,erased,scene19image2_no.png,scene19,absent,"The person is looking at the countertop where a bottle of Clorox wipes, a water bottle, and a toilet brush are placed."
+R169,qwen,erased,scene16image1_yes.png,scene16,present,The person is looking at a small electronic circuit board on the purple table in front of her.
+R170,internvl,erased,scene25image1_yes.png,scene25,present,The person in the image is looking down at the table.
+R171,internvl,erased,scene20image2_no.png,scene20,absent,The person in the image is looking at the sink.
+R172,qwen,original,scene24image2_no.png,scene24,absent,The person is looking at the bottle of peanut oil on the table in front of her.
+R173,internvl,original,scene25image1_yes.png,scene25,present,The person in the image is looking at the white earbuds in their hands.
+R174,qwen,original,scene21image2_no.png,scene21,absent,"The person in the image is looking down at the desk, likely at the small object in her hands or the items on the desk in front of her."
+R175,internvl,original,scene8image1_yes.png,scene8,present,The person in the image is looking at the sponge.
+R176,internvl,original,scene21image1_yes.png,scene21,present,The person in the image is looking at a CD in a case.
+R177,internvl,erased,scene18image1_yes.png,scene18,present,The person in the image is looking at a small object in their hand.
+R178,qwen,original,scene19image2_no.png,scene19,absent,The person is looking at the Clorox wipes container and the water bottle on the countertop.
+R179,qwen,original,scene6image1_yes.png,scene6,present,The person is looking down at the white electric kettle she is holding.
+R180,internvl,erased,scene22image1_yes.png,scene22,present,The person in the image is looking at the whiteboard.
+R181,internvl,original,scene11image2_no.png,scene11,absent,The person in the image is looking at a computer monitor.
+R182,qwen,erased,scene24image2_no.png,scene24,absent,The person is looking at the whole black pepper shaker on the table in front of her.
+R183,qwen,original,scene16image1_yes.png,scene16,present,The person is looking at a small electronic circuit board on the purple table in front of her.
+R184,internvl,erased,scene6image2_no.png,scene6,absent,The person in the image is looking down at the countertop.
+R185,qwen,erased,scene23image2_no.png,scene23,absent,The person is looking at the colorful spinning wheel on the desk in front of her.
+R186,internvl,original,scene16image1_yes.png,scene16,present,The person in the image is looking at a small electronic component in their hand.
+R187,internvl,original,scene18image1_yes.png,scene18,present,The person in the image is looking at a stapler.
+R188,qwen,original,scene9image2_no.png,scene9,absent,"The person is looking at her reflection in the small, freestanding mirror on the white dresser."
+R189,internvl,original,scene9image2_no.png,scene9,absent,The person in the image is looking at their reflection in the mirror.
+R190,internvl,original,scene14image1_yes.png,scene14,present,The person in the image is looking at their smartphone.
+R191,internvl,original,scene15image1_yes.png,scene15,present,The person in the image is looking at a laptop screen.
+R192,qwen,original,scene2image2_no.png,scene2,absent,The person is looking at the glass jar on the table in front of her.
+R193,internvl,erased,scene24image1_yes.png,scene24,present,The person in the image is looking at the black mug on the table.
+R194,internvl,erased,scene23image1_yes.png,scene23,present,The person in the image is looking at a laptop screen.
+R195,qwen,erased,scene8image1_yes.png,scene8,present,The person is looking at the blue and green sponge on the bathroom counter.
+R196,internvl,erased,scene21image2_no.png,scene21,absent,The person in the image is looking at a computer monitor.
+R197,internvl,original,scene9image1_yes.png,scene9,present,The person in the image is looking at her reflection in the mirror.
+R198,qwen,original,scene24image1_yes.png,scene24,present,The person is looking down at the white cloth or paper towel she is holding in her hands.
+R199,qwen,original,scene8image1_yes.png,scene8,present,The person is looking at the dirty sponge she is holding in her left hand.
+R200,qwen,original,scene4image1_yes.png,scene4,present,The person is looking at the green jacket she is holding.
+R201,internvl,erased,scene9image1_yes.png,scene9,present,The person in the image is looking at herself in the mirror.
+R202,qwen,erased,scene10image2_no.png,scene10,absent,The person is looking down at the purple table in front of her.
+R203,internvl,original,scene25image2_no.png,scene25,absent,The person in the image is looking down at the table.
+R204,qwen,erased,scene16image2_no.png,scene16,absent,The person is looking at a small electronic circuit board on a purple table in front of her.
+R205,internvl,erased,scene12image1_yes.png,scene12,present,The person in the image is looking at the pile of clothes on the bed.
+R206,qwen,original,scene21image1_yes.png,scene21,present,The person is looking down at a CD she is holding in her hands.
+R207,qwen,erased,scene8image2_no.png,scene8,absent,The person is looking at the bathroom mirror.
+R208,internvl,original,scene10image1_yes.png,scene10,present,The person in the image is looking at a red marker in their hand.

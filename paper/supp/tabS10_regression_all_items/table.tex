@@ -1,0 +1,28 @@
+% Table S10. Regression over all items
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-objreg).
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{l ccccc cc}
+\toprule
+Model & Hand & Apple & Mug & Phone & Plant & Hand $-$ held & Held $-$ plant \\
+\midrule
+Gaze-LLE        & \textbf{$+$30 [22, 38]} & \textbf{$+$26 [21, 31]} & \textbf{$+$8 [2, 13]} & \textbf{$+$18 [12, 24]} & \textbf{$-$7 [$-$12, $-$1]} & \textbf{$+$17 [9, 25]} & \textbf{$+$19 [12, 27]} \\
+ViTGaze         & \textbf{$+$17 [11, 24]} & \textbf{$+$4 [2, 7]} & \textbf{$-$3 [$-$6, $-$0]} & \textbf{$-$5 [$-$8, $-$2]} & $-$1 [$-$4, 3] & \textbf{$+$22 [15, 29]} & $-$3 [$-$8, 1] \\
+GazeAnywhere    & \textbf{$+$26 [19, 32]} & $-$2 [$-$5, 0] & $+$1 [$-$3, 5] & \textbf{$+$10 [5, 15]} & $+$2 [$-$4, 9] & \textbf{$+$21 [13, 28]} & $+$3 [$-$3, 9] \\
+Chong           & \textbf{$+$15 [9, 21]} & \textbf{$+$15 [11, 20]} & \textbf{$-$3 [$-$6, $-$1]} & \textbf{$+$10 [6, 15]} & \textbf{$-$3 [$-$6, $-$0]} & \textbf{$+$11 [5, 18]} & \textbf{$+$6 [2, 11]} \\
+Sharingan       & \textbf{$+$17 [11, 23]} & \textbf{$+$12 [8, 17]} & \textbf{$-$5 [$-$8, $-$2]} & $-$0 [$-$2, 2] & $+$2 [$-$1, 6] & \textbf{$+$20 [12, 26]} & \textbf{$-$5 [$-$10, $-$0]} \\
+PAGE ViT-S      & \textbf{$+$16 [9, 23]} & \textbf{$+$8 [5, 11]} & \textbf{$-$8 [$-$10, $-$5]} & \textbf{$+$6 [2, 10]} & $-$4 [$-$8, 1] & \textbf{$+$17 [11, 24]} & $+$3 [$-$2, 7] \\
+PAGE ViT-H+     & \textbf{$+$14 [8, 21]} & \textbf{$+$8 [4, 13]} & $-$3 [$-$6, 1] & \textbf{$+$14 [9, 19]} & \textbf{$+$6 [1, 11]} & \textbf{$+$9 [2, 15]} & $-$1 [$-$6, 5] \\
+PAGE ViT-B      & \textbf{$+$15 [9, 21]} & $+$2 [$-$0, 4] & \textbf{$-$6 [$-$9, $-$4]} & $+$2 [$-$1, 5] & $-$0 [$-$3, 3] & \textbf{$+$17 [12, 23]} & $-$2 [$-$7, 1] \\
+\midrule
+Random, run 1   & \textbf{$+$24 [16, 32]} & \textbf{$+$23 [16, 29]} & \textbf{$+$14 [10, 18]} & \textbf{$+$14 [10, 18]} & \textbf{$-$7 [$-$12, $-$2]} & \textbf{$+$10 [2, 18]} & \textbf{$+$21 [14, 28]} \\
+Random, run 2   & \textbf{$+$22 [14, 30]} & \textbf{$+$22 [17, 28]} & $-$0 [$-$6, 5] & \textbf{$+$8 [4, 12]} & \textbf{$-$7 [$-$13, $-$1]} & \textbf{$+$18 [10, 27]} & \textbf{$+$11 [4, 19]} \\
+No-hand, run 1  & $+$3 [$-$3, 9] & \textbf{$+$14 [10, 19]} & $+$3 [$-$1, 8] & \textbf{$+$14 [10, 18]} & \textbf{$-$10 [$-$16, $-$4]} & $-$6 [$-$12, 1] & \textbf{$+$19 [11, 27]} \\
+No-hand, run 2  & $+$4 [$-$3, 12] & \textbf{$+$14 [9, 18]} & $-$1 [$-$7, 4] & \textbf{$+$18 [13, 22]} & \textbf{$-$6 [$-$13, $-$0]} & $-$5 [$-$13, 4] & \textbf{$+$15 [7, 22]} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Regression over all items} (14,024 placements): extra pull of each item over an equally salient scrambled item or noise patch (percentage points, 95\% bootstrap interval over scenes; saliency and color contrast in the model as in \cref{tab:supp-reg}). Item terms cover the plain, matched and gray versions. \emph{Hand $-$ held}: hand minus the mean of mug and phone; \emph{Held $-$ plant}: mug and phone minus plant. Random and no-hand: Gaze-LLE retrained without random or hand-target images (\cref{sec:supp-retrain}). Bold: interval excludes zero ($-$0: an interval end between $-0.5$ and 0). Released models in the order of Table~\ref{tab:bias}, as in \cref{fig:supp-objreg}.}
+\label{tab:supp-objreg}
+\end{table*}

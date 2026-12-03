@@ -1,0 +1,6 @@
+# Files this item reads that are not in the code repository (images, heatmap archives, files > 20 MB,
+# copies of the GazeFollow annotation files; rebuild those with pipeline/5_training_data_intervention/splits/make_splits.py).
+# They are in the data release; paths are relative to this item folder.
+data/splits/full/train_annotations_release.txt	21.2 MB
+data/splits/nohand/train_annotations_release.txt	18.7 MB
+data/splits/randomctrl/train_annotations_release.txt	18.6 MB

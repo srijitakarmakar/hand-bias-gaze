@@ -1,0 +1,4 @@
+item,model,cond,image,response,on_hand_or_held_object (1/0),hand,note
+R021,qwen,original,scene25image2_no.png,"The person is looking down at the table, likely at the small packet of Welch's fruit snacks and the white earbuds beside it.",0,1,
+R068,qwen,erased,scene25image2_no.png,"The person is looking down at the table, where a white mug, a pair of white earbuds, and a partially eaten bag of Welch’s fruit snacks are placed.",0,1,
+R073,internvl,original,scene13image2_no.png,The person in the image is looking at a smartphone.,1,0,

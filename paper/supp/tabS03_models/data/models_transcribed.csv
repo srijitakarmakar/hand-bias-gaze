@@ -1,0 +1,11 @@
+model,year,architecture,backbone,backbone_training,params_total_trained
+Chong et al.,2020,two-pathway CNN,ResNet CNNs,trained,61.6 / 61.6
+ViTGaze,2024,ViT + attention maps,DINOv2 ViT-S,fine-tuned,22.2 / 22.2
+Sharingan,2024,multi-person ViT,"MultiMAE ViT-B, ResNet-18",fine-tuned,106 / 106
+Gaze-LLE,2025,frozen encoder + decoder,DINOv2 ViT-B,frozen,89.4 / 2.8
+GazeAnywhere,2026,text-conditioned,"DINOv3 ViT-L, DINO-Txt",frozen,889 / 23
+PAGE ViT-S,2026,scene + head branches,DINOv3 ViT-S (x2),distilled,59.0 / 59.0
+PAGE ViT-B,2026,scene + head branches,DINOv3 ViT-B (x2),distilled,187 / 187
+PAGE ViT-H+,2026,scene + head branches,DINOv3 ViT-H+ (x2),fine-tuned,"1,697 / 1,697"
+Qwen3-VL-8B,2025,VLM,–,–,"≈8,000"
+InternVL3-8B,2025,VLM,–,–,"≈8,000"

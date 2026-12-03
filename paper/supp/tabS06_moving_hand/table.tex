@@ -1,0 +1,25 @@
+% Table S6. Moving the hand (round 2)
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-move).
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l ccc}
+\toprule
+& \multicolumn{2}{c}{Moved away} & Moved \\
+\cmidrule(lr){2-3}
+Model & held (80) & empty (79) & closer (31) \\
+\midrule
+Gaze-LLE      & 9 $\to$ 61 & 5 $\to$ 44 & 0 $\to$ 13 \\
+GazeAnywhere  & 4 $\to$ 54 & 4 $\to$ 42 & 0 $\to$ 6 \\
+ViTGaze       & 4 $\to$ 52 & 1 $\to$ 33 & 0 $\to$ 6 \\
+PAGE ViT-S    & 6 $\to$ 45 & 5 $\to$ 30 & 0 $\to$ 0 \\
+PAGE ViT-B    & 4 $\to$ 38 & 5 $\to$ 33 & 0 $\to$ 0 \\
+Chong         & 4 $\to$ 36 & 4 $\to$ 34 & 0 $\to$ 0 \\
+Sharingan     & 2 $\to$ 36 & 5 $\to$ 32 & 0 $\to$ 0 \\
+PAGE ViT-H+   & 5 $\to$ 35 & 6 $\to$ 23 & 0 $\to$ 0 \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Moving the hand} (round 2). Percentage of placements at which the predicted point falls on the spot the hand is moved to, before $\to$ after the move. Placements overlapping the target or the head are excluded; number of placements in parentheses. All increases for moves away from the person are significant (two-sided exact McNemar test per model, Benjamini--Hochberg~\cite{benjamini1995fdr} across the eight models, all $q{<}.001$). Sorted by the held, moved-away value after the move.}
+\label{tab:supp-move}
+\end{table}

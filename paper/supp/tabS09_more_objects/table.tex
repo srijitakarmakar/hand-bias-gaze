@@ -1,0 +1,28 @@
+% Table S9. Hand versus other objects at the same 145 placements
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-moreobj).
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l cccccc}
+\toprule
+Model & Hand & Apple & Mug & Phone & Plant & Noise \\
+\midrule
+Gaze-LLE        & 50 & 45 & 35 & 32 & 12 & 1 \\
+ViTGaze         & 41 & 22 & 13 & 6 & 10 & 6 \\
+GazeAnywhere    & 44 & 8 & 16 & 20 & 12 & 2 \\
+Chong           & 35 & 33 & 5 & 29 & 9 & 1 \\
+Sharingan       & 32 & 37 & 12 & 14 & 12 & 2 \\
+PAGE ViT-S      & 34 & 26 & 6 & 19 & 7 & 5 \\
+PAGE ViT-H+     & 26 & 24 & 9 & 21 & 14 & 4 \\
+PAGE ViT-B      & 32 & 10 & 3 & 8 & 10 & 3 \\
+\midrule
+Random, run 1   & 46 & 39 & 37 & 21 & 11 & 1 \\
+Random, run 2   & 43 & 42 & 28 & 23 & 14 & 8 \\
+No-hand, run 1  & 30 & 35 & 34 & 34 & 12 & 6 \\
+No-hand, run 2  & 27 & 26 & 29 & 27 & 14 & 2 \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Hand versus other objects at the same 145 placements} away from the person: percentage of placements at which the predicted point falls on the moved item (before the move: 0--8\% for every item). Plain versions; \emph{Noise}: square white-noise patch of the same area. Random and no-hand: Gaze-LLE retrained without random or hand-target images (\cref{sec:supp-retrain}). Models in the order of Table~\ref{tab:bias}.}
+\label{tab:supp-moreobj}
+\end{table}

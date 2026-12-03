@@ -1,0 +1,26 @@
+% Table S16. Gaze-LLE released and retrained on each training set
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-retrain).
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l c cc cc cc}
+\toprule
+& & \multicolumn{2}{c}{Full} & \multicolumn{2}{c}{Random} & \multicolumn{2}{c}{No-hand} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Measure & Released & run 1 & run 2 & run 1 & run 2 & run 1 & run 2 \\
+\midrule
+GazeFollow AUC $\uparrow$ / min L2 $\downarrow$ & .956 / .045 & .956 / .046 & .955 / .047 & .954 / .047 & .955 / .047 & .954 / .048 & .955 / .049 \\
+GWI on hand, point (heatmap)              & 63 (37) & 63 (38) & 60 (37) & 65 (39) & 60 (33) & 38 (19) & 38 (21) \\
+Erasure, point (re-pasted $\to$ erased)   & 62$\to$31 & 60$\to$29 & 63$\to$33 & 58$\to$25 & 56$\to$27 & 35$\to$25 & 37$\to$31 \\
+Erasure, heatmap                          & 36$\to$21 & 37$\to$19 & 36$\to$20 & 37$\to$20 & 32$\to$16 & 19$\to$17 & 21$\to$21 \\
+Moved away, held (80)                     & 9$\to$61 & 9$\to$60 & 8$\to$55 & 6$\to$56 & 5$\to$56 & 9$\to$48 & 10$\to$46 \\
+Moved away, empty (79)                    & 5$\to$44 & 6$\to$38 & 5$\to$42 & 4$\to$43 & 6$\to$35 & 8$\to$19 & 6$\to$14 \\
+Hand, 156 placements                      & 7$\to$52 & 8$\to$48 & 6$\to$47 & 5$\to$49 & 5$\to$45 & 7$\to$32 & 7$\to$29 \\
+Scrambled apple, same placements          & 1$\to$38 & 0$\to$35 & 1$\to$34 & 1$\to$37 & 1$\to$38 & 1$\to$40 & 0$\to$36 \\
+Hand $-$ scrambled apple (pp, 95\% CI)    & $+14$ [1, 25] & $+16$ [5, 26] & $+13$ [2, 24] & $+5$ [$-7$, 15] & $+6$ [$-5$, 18] & $-21$ [$-31$, $-11$] & $-20$ [$-31$, $-7$] \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Gaze-LLE released and retrained on each training set} (two training runs per training set). Percentages of GWI photographs or placements. Erasure: $p{<}.001$ for all models except no-hand (point $p{=}.27$ and $.55$; heatmap $p{=}.68$ and $.70$). Last row: hand coefficient of the regression in \cref{tab:supp-reg}.}
+\label{tab:supp-retrain}
+\end{table*}

@@ -1,0 +1,34 @@
+# Files this item reads that are not in the code repository (images, heatmap archives, files > 20 MB,
+# copies of the GazeFollow annotation files; rebuild those with pipeline/5_training_data_intervention/splits/make_splits.py).
+# They are in the data release; paths are relative to this item folder.
+data/gwi_gradient_h/dx+0000/scene10image2_no.png	0.7 MB
+data/gwi_gradient_h/dx+0000/scene11image2_no.png	0.6 MB
+data/gwi_gradient_h/dx+0000/scene1image1_yes.png	0.6 MB
+data/gwi_gradient_h/dx+0000/scene22image1_yes.png	0.5 MB
+data/gwi_gradient_h/dx+0000/scene26image1_yes.png	0.6 MB
+data/gwi_gradient_h/dx+0000/scene9image2_no.png	0.5 MB
+data/gwi_gradient_h/dx+0050/scene10image2_no.png	0.7 MB
+data/gwi_gradient_h/dx+0050/scene1image1_yes.png	0.6 MB
+data/gwi_gradient_h/dx+0050/scene26image1_yes.png	0.6 MB
+data/gwi_gradient_h/dx+0050/scene9image2_no.png	0.5 MB
+data/gwi_gradient_h/dx+0100/scene10image2_no.png	0.7 MB
+data/gwi_gradient_h/dx+0100/scene9image2_no.png	0.5 MB
+data/gwi_gradient_h/dx+0150/scene10image2_no.png	0.7 MB
+data/gwi_gradient_h/dx+0150/scene9image2_no.png	0.5 MB
+data/gwi_gradient_h/dx+0200/scene1image1_yes.png	0.7 MB
+data/gwi_gradient_h/dx+0200/scene9image2_no.png	0.5 MB
+data/gwi_gradient_h/dx+0300/scene26image1_yes.png	0.6 MB
+data/gwi_gradient_h/dx+0350/scene1image1_yes.png	0.6 MB
+data/gwi_gradient_h/dx+0350/scene26image1_yes.png	0.6 MB
+data/gwi_gradient_h/dx+0400/scene10image2_no.png	0.7 MB
+data/gwi_gradient_h/dx+0450/scene26image1_yes.png	0.6 MB
+data/gwi_gradient_h/dx+0500/scene1image1_yes.png	0.7 MB
+data/gwi_gradient_h/dx-0050/scene11image2_no.png	0.6 MB
+data/gwi_gradient_h/dx-0050/scene22image1_yes.png	0.5 MB
+data/gwi_gradient_h/dx-0150/scene11image2_no.png	0.6 MB
+data/gwi_gradient_h/dx-0200/scene22image1_yes.png	0.5 MB
+data/gwi_gradient_h/dx-0300/scene22image1_yes.png	0.5 MB
+data/gwi_gradient_h/dx-0350/scene11image2_no.png	0.6 MB
+data/gwi_gradient_h/dx-0450/scene11image2_no.png	0.6 MB
+data/gwi_gradient_h/dx-0450/scene22image1_yes.png	0.5 MB
+data/results_v6/grad_h/heatmaps_gazeanywhere_native.npz	0.2 MB

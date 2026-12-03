@@ -1,0 +1,23 @@
+% Table S12. What drives the pull of a moved hand
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-angle).
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l cccc}
+\toprule
+Model & Angle & Color contrast & Distance & Saliency \\
+\midrule
+Gaze-LLE     & $\mathbf{-11.5}$ & $\mathbf{+5.1}$ & $+3.2$ & $+0.4$ \\
+PAGE ViT-S   & $\mathbf{-10.1}$ & $+3.0$ & $+2.7$ & $+0.3$ \\
+ViTGaze      & $\mathbf{-10.0}$ & $+3.4$ & $-1.9$ & $-0.2$ \\
+PAGE ViT-B   & $\mathbf{-10.0}$ & $\mathbf{+4.3}$ & $-1.2$ & $+1.2$ \\
+GazeAnywhere & $\mathbf{-9.8}$  & $\mathbf{+8.7}$ & $+1.4$ & $-1.6$ \\
+Sharingan    & $\mathbf{-8.0}$  & $\mathbf{+5.5}$ & $+1.9$ & $-0.5$ \\
+PAGE ViT-H+  & $\mathbf{-7.9}$  & $+3.1$ & $+0.1$ & $+0.7$ \\
+Chong        & $\mathbf{-5.9}$  & $-0.4$ & $\mathbf{+4.8}$ & $\mathbf{+1.9}$ \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{What drives the pull of a moved hand.} Change in heatmap share on the hand (percentage points) per standard deviation of each predictor: angle from the line of sight (SD 26$^\circ$), color contrast ($\Delta E$, SD 17), distance from the head (SD 132 pixels), saliency (SD 0.7). 446 gradient placements; bold: 95\% bootstrap interval over scenes excludes zero. Sorted by the angle coefficient.}
+\label{tab:supp-angle}
+\end{table}

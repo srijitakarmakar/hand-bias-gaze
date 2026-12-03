@@ -1,0 +1,13 @@
+Inputs not copied because the script reads every entry of these large archives.
+reproduce.py falls back to these project files when they are present.
+
+results_v6/gf_test/heatmaps_gazelle_baseline.npz	33 MB
+results_v6/gf_test/heatmaps_gazelle_full.npz	32 MB
+results_v6/gf_test/heatmaps_gazelle_full_seed1.npz	32 MB
+results_v6/gf_test/heatmaps_gazelle_nohand.npz	33 MB
+results_v6/gf_test/heatmaps_gazelle_nohand_seed1.npz	33 MB
+results_v6/gf_test/heatmaps_gazelle_randomctrl.npz	33 MB
+results_v6/gf_test/heatmaps_gazelle_randomctrl_seed1.npz	32 MB
+results_v6/gf_test/heatmaps_page_vitb.npz	31 MB
+results_v6/gf_test/heatmaps_page_vithplus.npz	33 MB
+results_v6/gf_test/heatmaps_page_vits.npz	32 MB

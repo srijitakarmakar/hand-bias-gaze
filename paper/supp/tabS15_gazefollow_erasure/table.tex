@@ -1,0 +1,26 @@
+% Table S15. Erasing non-target hands in GazeFollow test images
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-gf).
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{l ccc cc}
+\toprule
+& \multicolumn{3}{c}{Point on a hand (\%)} & Heatmap (\%) & min L2 \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-5}\cmidrule(lr){6-6}
+Model & Orig. & Rep. & Erased & Rep. $\to$ Erased & Rep. $\to$ Erased \\
+\midrule
+Gaze-LLE     & 0.8 & 0.6 & 0.8 & 1.8 $\to$ 1.8 & 0.0444 $\to$ 0.0444 \\
+ViTGaze      & 1.5 & 1.4 & 1.1 & 1.6 $\to$ 1.3$^*$ & 0.0475 $\to$ 0.0457 \\
+GazeAnywhere & 2.3 & 2.1 & 2.0 & 2.6 $\to$ 2.7 & 0.0799 $\to$ 0.0783 \\
+Chong        & 3.2 & 3.1 & 1.2$^*$ & 2.8 $\to$ 2.0$^*$ & 0.0774 $\to$ 0.0728 \\
+Sharingan    & 1.8 & 1.8 & 1.2 & 2.4 $\to$ 1.7$^*$ & 0.0514 $\to$ 0.0503 \\
+PAGE ViT-S   & 0.8 & 0.7 & 0.3 & 1.5 $\to$ 1.3$^*$ & 0.0282 $\to$ 0.0276 \\
+PAGE ViT-H+  & 0.4 & 0.5 & 0.4 & 1.3 $\to$ 1.3$^*$ & 0.0256 $\to$ 0.0257 \\
+PAGE ViT-B   & 0.3 & 0.3 & 0.2 & 1.2 $\to$ 1.2$^*$ & 0.0259 $\to$ 0.0258 \\
+\bottomrule
+\end{tabular}}
+\caption{\textbf{Erasing non-target hands in GazeFollow test images} (1,196 images, 774 photographs). The hand region covers 2.2\% of the image on average. $^*$: $q{<}.05$ (re-pasted vs.\ erased); besides Chong and Sharingan, several heatmap changes are significant but at most 0.3 percentage points. No change in minimum L2 is significant (all $q{\geq}.25$). GazeAnywhere on the 713 images with official Gaze-Co prompts and the 384 single-person images give the same picture. Models in the order of Table~\ref{tab:bias}.}
+\label{tab:supp-gf}
+\end{table}

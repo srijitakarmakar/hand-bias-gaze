@@ -1,0 +1,5 @@
+Inputs not copied because the script reads every entry of these large archives.
+reproduce.py falls back to these project files when they are present.
+
+results_v6/gf_test/heatmaps_gazeanywhere.npz	21 MB
+results_v6/gf_test/heatmaps_vitgaze.npz	280 MB

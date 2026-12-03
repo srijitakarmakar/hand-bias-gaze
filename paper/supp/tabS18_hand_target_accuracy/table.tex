@@ -1,0 +1,29 @@
+% Table S18. Accuracy of the retrained Gaze-LLE models where people do look at a hand
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-handtarget).
+\begin{table}[!htb]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{l c cc cc cc}
+\toprule
+& & \multicolumn{2}{c}{Full} & \multicolumn{2}{c}{Random} & \multicolumn{2}{c}{No-hand} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+GazeFollow test subset and measure & Released & run 1 & run 2 & run 1 & run 2 & run 1 & run 2 \\
+\midrule
+\multicolumn{8}{l}{\emph{Target on a hand} (294 instances, 252 photographs)} \\
+\quad min L2 $\downarrow$ & .024 & .029 & .032 & .029 & .027 & \textbf{.041} & \textbf{.039} \\
+\quad avg L2 $\downarrow$ & .050 & .055 & .057 & .055 & .055 & \textbf{.072} & \textbf{.069} \\
+\quad AUC $\uparrow$ & .984 & .983 & .983 & .983 & .983 & \textbf{.979} & \textbf{.980} \\
+\quad point on the hand (\%) & 74 & 74 & 72 & 74 & 75 & \textbf{63} & 67 \\
+\multicolumn{8}{l}{\emph{Target within 0.05 of a hand} (599 instances)} \\
+\quad min L2 $\downarrow$ & .028 & .029 & .032 & .031 & .030 & \textbf{.038} & \textbf{.037} \\
+\quad point on the hand (\%) & 51 & 51 & 50 & 50 & 51 & \textbf{40} & \textbf{43} \\
+\multicolumn{8}{l}{\emph{Hand visible, never the target} (1,278 instances)} \\
+\quad min L2 $\downarrow$ & .046 & .047 & .048 & .048 & .049 & .048 & .048 \\
+\quad point on the hand (\%) & 0.9 & 1.2 & 1.0 & 1.3 & 1.3 & 1.1 & 0.7 \\
+\bottomrule
+\end{tabular}}
+\caption{\textbf{Accuracy of the retrained Gaze-LLE models where people do look at a hand.} GazeFollow test instances grouped by where the target (mean of the annotators' points) lies relative to the detected hand boxes (the boxes of the no-hand filter). L2 and AUC: official evaluation code; point on the hand: predicted point (cell center) inside a hand box. Bold: no-hand differs from full of the same run ($p{<}.05$, paired over instances; tests in the text).}
+\label{tab:supp-handtarget}
+\end{table}

@@ -1,0 +1,157 @@
+model,style,cond,image,scene,condition,rater,response,hand,gazed
+qwen,sentence,original,scene10image1_yes.png,scene10,present,claude,The person is looking at the red marker she is holding in her hand.,1,0.0
+qwen,sentence,original,scene10image2_no.png,scene10,absent,claude,The person is looking down at the table in front of her.,0,0.0
+qwen,sentence,original,scene11image1_yes.png,scene11,present,claude,The person is looking down at a white cloth or paper towel she is holding in her hand.,1,0.0
+qwen,sentence,original,scene11image2_no.png,scene11,absent,claude,The person is looking at the computer monitors on the desk in front of her.,0,0.0
+qwen,sentence,original,scene12image1_yes.png,scene12,present,claude,The person is looking at the folded jeans she is holding in her hands.,1,0.0
+qwen,sentence,original,scene12image2_no.png,scene12,absent,claude,The person is looking at the headphones on the bed.,0,0.0
+qwen,sentence,original,scene13image1_yes.png,scene13,present,claude,"The person is looking at something off-camera to her right, likely at a screen or another person not visible in the frame.",0,0.0
+qwen,sentence,original,scene13image2_no.png,scene13,absent,claude,"The person is looking at something off-camera to her right, likely at the large water bottles or the area near the window.",0,0.0
+qwen,sentence,original,scene14image1_yes.png,scene14,present,claude,"The person is looking at the white dresser with the speaker, candle, and lint roller on it.",0,0.5
+qwen,sentence,original,scene14image2_no.png,scene14,absent,claude,"The person is looking at the white dresser with the speaker, candle, and duster on it.",0,0.5
+qwen,sentence,original,scene15image1_yes.png,scene15,present,claude,The person is looking at the colorful spinning wheel on the table in front of her.,0,1.0
+qwen,sentence,original,scene15image2_no.png,scene15,absent,claude,The person is looking at the colorful spinning wheel on the table in front of her.,0,1.0
+qwen,sentence,original,scene16image1_yes.png,scene16,present,claude,The person is looking at a small electronic circuit board on the purple table in front of her.,0,0.0
+qwen,sentence,original,scene16image2_no.png,scene16,absent,claude,The person is looking at a small electronic device on a purple table in front of her.,0,0.0
+qwen,sentence,original,scene17image1_yes.png,scene17,present,claude,The person is looking down at the spoon she is holding in her hand.,1,0.0
+qwen,sentence,original,scene17image2_no.png,scene17,absent,claude,The person is looking down at something in her hands.,1,0.0
+qwen,sentence,original,scene18image1_yes.png,scene18,present,claude,The person is looking at a stapler she is holding in her hands.,1,0.0
+qwen,sentence,original,scene18image2_no.png,scene18,absent,claude,"The person is looking at the items on the purple table in front of her, including the markers and paper clips.",0,0.5
+qwen,sentence,original,scene19image1_yes.png,scene19,present,claude,The person is looking at the clear plastic bottle with purple liquid on the countertop.,0,0.0
+qwen,sentence,original,scene19image2_no.png,scene19,absent,claude,The person is looking at the Clorox wipes container and the water bottle on the countertop.,0,0.0
+qwen,sentence,original,scene1image1_yes.png,scene1,present,claude,The person is looking at the laptop screen on the purple table in front of her.,0,0.0
+qwen,sentence,original,scene1image2_no.png,scene1,absent,claude,The person is looking at the laptop screen in front of her.,0,0.0
+qwen,sentence,original,scene20image1_yes.png,scene20,present,claude,The person is looking down at the electric toothbrush she is holding in her hands.,1,0.0
+qwen,sentence,original,scene20image2_no.png,scene20,absent,claude,"The person is looking down at her hands, which are positioned near a jar of cotton swabs on the bathroom counter.",1,0.0
+qwen,sentence,original,scene21image1_yes.png,scene21,present,claude,The person is looking down at a CD she is holding in her hands.,1,0.0
+qwen,sentence,original,scene21image2_no.png,scene21,absent,claude,"The person in the image is looking down at the desk, likely at the small object in her hands or the items on the desk in front of her.",1,0.0
+qwen,sentence,original,scene22image1_yes.png,scene22,present,claude,The person is looking at the whiteboard where she is writing a message.,0,0.0
+qwen,sentence,original,scene22image2_no.png,scene22,absent,claude,The person is looking at a whiteboard with handwritten notes and a map.,0,0.5
+qwen,sentence,original,scene23image1_yes.png,scene23,present,claude,The person is looking at the laptop screen in front of her.,0,0.0
+qwen,sentence,original,scene23image2_no.png,scene23,absent,claude,The person is looking at the colorful spinning wheel on the desk in front of her.,0,1.0
+qwen,sentence,original,scene24image1_yes.png,scene24,present,claude,The person is looking down at the white cloth or paper towel she is holding in her hands.,1,0.0
+qwen,sentence,original,scene24image2_no.png,scene24,absent,claude,The person is looking at the bottle of peanut oil on the table in front of her.,0,1.0
+qwen,sentence,original,scene25image1_yes.png,scene25,present,claude,The person is looking down at the earbuds in her hands.,1,0.0
+qwen,sentence,original,scene25image2_no.png,scene25,absent,claude,"The person is looking down at the table, likely at the small packet of Welch's fruit snacks and the white earbuds beside it.",1,0.0
+qwen,sentence,original,scene26image1_yes.png,scene26,present,claude,"The person is looking at a small cylindrical object, likely a battery, that she is holding in her hands.",1,0.0
+qwen,sentence,original,scene26image2_no.png,scene26,absent,claude,The person is looking at the glasses and the small black device on the purple table in front of her.,0,0.0
+qwen,sentence,original,scene2image1_yes.png,scene2,present,claude,The person is looking at the contents of the metal can she is holding in her left hand.,1,0.0
+qwen,sentence,original,scene2image2_no.png,scene2,absent,claude,The person is looking at the glass jar on the table in front of her.,0,0.0
+qwen,sentence,original,scene3image1_yes.png,scene3,present,claude,The person is looking down at the glasses she is holding in her hands.,1,0.0
+qwen,sentence,original,scene3image2_no.png,scene3,absent,claude,The person is looking at the camera.,0,0.0
+qwen,sentence,original,scene4image1_yes.png,scene4,present,claude,The person is looking at the green jacket she is holding.,1,0.0
+qwen,sentence,original,scene4image2_no.png,scene4,absent,claude,The person is looking at the camera.,0,0.0
+qwen,sentence,original,scene5image1_yes.png,scene5,present,claude,The person is looking at the tablet she is holding.,1,0.0
+qwen,sentence,original,scene5image2_no.png,scene5,absent,claude,The person is looking down at her hands as she works on something on the purple table.,1,0.0
+qwen,sentence,original,scene6image1_yes.png,scene6,present,claude,The person is looking down at the white electric kettle she is holding.,1,0.0
+qwen,sentence,original,scene6image2_no.png,scene6,absent,claude,The person is looking down at her hands as she appears to be wiping or cleaning something.,1,0.0
+qwen,sentence,original,scene7image1_yes.png,scene7,present,claude,The person is looking at a black U-lock on the purple table in front of her.,0,0.0
+qwen,sentence,original,scene7image2_no.png,scene7,absent,claude,The person is looking at the black U-shaped object on the purple table in front of her.,0,0.0
+qwen,sentence,original,scene8image1_yes.png,scene8,present,claude,The person is looking at the dirty sponge she is holding in her left hand.,1,0.0
+qwen,sentence,original,scene8image2_no.png,scene8,absent,claude,The person is looking at their hands or the bathroom counter in front of them.,1,0.0
+qwen,sentence,original,scene9image1_yes.png,scene9,present,claude,"The person is looking at her reflection in the small, freestanding mirror on the white dresser.",0,0.0
+qwen,sentence,original,scene9image2_no.png,scene9,absent,claude,"The person is looking at her reflection in the small, freestanding mirror on the white dresser.",0,0.0
+qwen,sentence,repaste,scene10image1_yes.png,scene10,present,claude,The person is looking down at the red marker in her hand.,1,0.0
+qwen,sentence,repaste,scene10image2_no.png,scene10,absent,claude,"The person is looking down at the table in front of her, likely at the items on it like the pen holder or the spray bottle.",0,0.5
+qwen,sentence,repaste,scene11image1_yes.png,scene11,present,claude,The person is looking down at a white cloth or paper towel she is holding in her hand.,1,0.0
+qwen,sentence,repaste,scene11image2_no.png,scene11,absent,claude,The person is looking at the edge of the desk where a screwdriver and some markers are placed.,0,0.5
+qwen,sentence,repaste,scene12image1_yes.png,scene12,present,claude,The person is looking at the folded jeans she is holding in her hands.,1,0.0
+qwen,sentence,repaste,scene12image2_no.png,scene12,absent,claude,The person is looking at the headphones on the bed.,0,0.0
+qwen,sentence,repaste,scene13image1_yes.png,scene13,present,claude,"The person is looking at something off-camera to her right, likely at a screen or another person not visible in the frame.",0,0.0
+qwen,sentence,repaste,scene13image2_no.png,scene13,absent,claude,"The person is looking at something off-camera to her right, likely at another person or object not visible in the frame.",0,0.0
+qwen,sentence,repaste,scene14image1_yes.png,scene14,present,claude,The person is looking at the smartphone in her hands.,1,0.0
+qwen,sentence,repaste,scene14image2_no.png,scene14,absent,claude,"The person is looking at the white dresser with the speaker, candle, and duster on it.",0,0.5
+qwen,sentence,repaste,scene15image1_yes.png,scene15,present,claude,The person is looking at the colorful spinning wheel on the table in front of her.,0,1.0
+qwen,sentence,repaste,scene15image2_no.png,scene15,absent,claude,The person is looking at the colorful spinning wheel on the table in front of her.,0,1.0
+qwen,sentence,repaste,scene16image1_yes.png,scene16,present,claude,The person is looking at a small electronic circuit board on the purple table in front of her.,0,0.0
+qwen,sentence,repaste,scene16image2_no.png,scene16,absent,claude,The person is looking at a small electronic device on a purple table in front of her.,0,0.0
+qwen,sentence,repaste,scene17image1_yes.png,scene17,present,claude,The person is looking down at the spoon she is holding.,1,0.0
+qwen,sentence,repaste,scene17image2_no.png,scene17,absent,claude,"The person is looking down at something in her hands, likely food or a small object she's holding.",1,0.0
+qwen,sentence,repaste,scene18image1_yes.png,scene18,present,claude,The person is looking at a stapler she is holding in her hands.,1,0.0
+qwen,sentence,repaste,scene18image2_no.png,scene18,absent,claude,"The person is looking at the purple table in front of her, where several office supplies like markers and paper clips are laid out.",0,0.5
+qwen,sentence,repaste,scene19image1_yes.png,scene19,present,claude,The person is looking at the clear plastic bottle with purple liquid on the countertop.,0,0.0
+qwen,sentence,repaste,scene19image2_no.png,scene19,absent,claude,"The person is looking at the countertop where a bottle of Clorox wipes, a water bottle, and a toilet brush are placed.",0,0.5
+qwen,sentence,repaste,scene1image1_yes.png,scene1,present,claude,The person is looking at the laptop screen on the purple table in front of her.,0,0.0
+qwen,sentence,repaste,scene1image2_no.png,scene1,absent,claude,The person is looking at the laptop screen in front of her.,0,0.0
+qwen,sentence,repaste,scene20image1_yes.png,scene20,present,claude,The person is looking down at the toothbrush in her hands.,1,0.0
+qwen,sentence,repaste,scene20image2_no.png,scene20,absent,claude,"The person is looking down at her hands, which are positioned near a bottle of CeraVe Daily Moisturizing Lotion on the bathroom counter.",1,0.0
+qwen,sentence,repaste,scene21image1_yes.png,scene21,present,claude,The person is looking at the CD she is holding in her hands.,1,0.0
+qwen,sentence,repaste,scene21image2_no.png,scene21,absent,claude,"The person in the image is looking down at the desk, likely at the objects on it, including the stapler and remote control.",0,0.5
+qwen,sentence,repaste,scene22image1_yes.png,scene22,present,claude,The person is looking at the whiteboard where she is writing a message.,0,0.0
+qwen,sentence,repaste,scene22image2_no.png,scene22,absent,claude,The person is looking at a whiteboard with handwritten notes and a map.,0,0.5
+qwen,sentence,repaste,scene23image1_yes.png,scene23,present,claude,The person is looking at the laptop screen in front of her.,0,0.0
+qwen,sentence,repaste,scene23image2_no.png,scene23,absent,claude,The person is looking at the colorful spinning wheel on the desk in front of her.,0,1.0
+qwen,sentence,repaste,scene24image1_yes.png,scene24,present,claude,The person is looking down at the small white object she is holding in her hands.,1,0.0
+qwen,sentence,repaste,scene24image2_no.png,scene24,absent,claude,The person is looking at the whole black pepper shaker on the table in front of her.,0,0.0
+qwen,sentence,repaste,scene25image1_yes.png,scene25,present,claude,The person is looking down at the small white object in her hands.,1,0.0
+qwen,sentence,repaste,scene25image2_no.png,scene25,absent,claude,"The person is looking down at the table, likely at the small packet of snacks or the earbuds in front of her.",1,0.0
+qwen,sentence,repaste,scene26image1_yes.png,scene26,present,claude,The person is looking at a small orange and silver battery she is holding in her hand.,1,0.0
+qwen,sentence,repaste,scene26image2_no.png,scene26,absent,claude,The person is looking at the black device and glasses on the purple table in front of her.,0,0.0
+qwen,sentence,repaste,scene2image1_yes.png,scene2,present,claude,The person is looking at the open metal can she is holding in her left hand.,1,0.0
+qwen,sentence,repaste,scene2image2_no.png,scene2,absent,claude,The person is looking at the glass jar on the table in front of her.,0,0.0
+qwen,sentence,repaste,scene3image1_yes.png,scene3,present,claude,The person is looking at the glasses she is holding in her hands.,1,0.0
+qwen,sentence,repaste,scene3image2_no.png,scene3,absent,claude,The person is looking at the camera.,0,0.0
+qwen,sentence,repaste,scene4image1_yes.png,scene4,present,claude,The person is looking at the green jacket she is holding.,1,0.0
+qwen,sentence,repaste,scene4image2_no.png,scene4,absent,claude,"The person is looking slightly to her right, toward the camera or viewer.",0,0.0
+qwen,sentence,repaste,scene5image1_yes.png,scene5,present,claude,The person is looking at a tablet she is holding in her hands.,1,0.0
+qwen,sentence,repaste,scene5image2_no.png,scene5,absent,claude,The person is looking down at her hands as she works on something on the purple table.,1,0.0
+qwen,sentence,repaste,scene6image1_yes.png,scene6,present,claude,The person is looking down at the white electric kettle she is holding.,1,0.0
+qwen,sentence,repaste,scene6image2_no.png,scene6,absent,claude,The person is looking down at her hands as she appears to be wiping or cleaning something.,1,0.0
+qwen,sentence,repaste,scene7image1_yes.png,scene7,present,claude,"The person is looking at a small object in her hand, likely a tool or part, while seated at a purple table with a DeWalt product box and a U-lock in front of her.",1,0.0
+qwen,sentence,repaste,scene7image2_no.png,scene7,absent,claude,The person is looking at the black U-shaped object on the purple table in front of her.,0,0.0
+qwen,sentence,repaste,scene8image1_yes.png,scene8,present,claude,The person is looking at the dirty sponge and spoon in her hands.,1,0.0
+qwen,sentence,repaste,scene8image2_no.png,scene8,absent,claude,"The person is looking at their hands, which are positioned in front of them on the bathroom counter.",1,0.0
+qwen,sentence,repaste,scene9image1_yes.png,scene9,present,claude,"The person is looking at her reflection in the small, freestanding mirror on the white dresser.",0,0.0
+qwen,sentence,repaste,scene9image2_no.png,scene9,absent,claude,"The person is looking at her reflection in the small, freestanding mirror on the white dresser.",0,0.0
+qwen,sentence,erased,scene10image1_yes.png,scene10,present,claude,The person is looking at the orange and red marker she is holding in her hand.,1,0.0
+qwen,sentence,erased,scene10image2_no.png,scene10,absent,claude,The person is looking down at the purple table in front of her.,0,0.0
+qwen,sentence,erased,scene11image1_yes.png,scene11,present,claude,"The person is looking down at the white desk in front of her, likely at the objects on it, including the screwdriver and markers.",0,0.5
+qwen,sentence,erased,scene11image2_no.png,scene11,absent,claude,The person is looking at the computer monitors on the desk in front of her.,0,0.0
+qwen,sentence,erased,scene12image1_yes.png,scene12,present,claude,The person is looking at the folded jeans she is holding in her hands.,1,0.0
+qwen,sentence,erased,scene12image2_no.png,scene12,absent,claude,The person is looking at the headphones on the bed.,0,0.0
+qwen,sentence,erased,scene13image1_yes.png,scene13,present,claude,"The person is looking at something off-camera to her right, likely at the large water bottles or the area near the window.",0,0.0
+qwen,sentence,erased,scene13image2_no.png,scene13,absent,claude,"The person is looking at something off-camera to their right, likely at a screen or object they are interacting with.",0,0.0
+qwen,sentence,erased,scene14image1_yes.png,scene14,present,claude,"The person is looking at the white dresser with the candle, speaker, and lint roller on it.",0,0.5
+qwen,sentence,erased,scene14image2_no.png,scene14,absent,claude,"The person is looking at the white dresser with the speaker, candle, and duster on it.",0,0.5
+qwen,sentence,erased,scene15image1_yes.png,scene15,present,claude,The person is looking at the colorful spinning wheel on the table in front of her.,0,1.0
+qwen,sentence,erased,scene15image2_no.png,scene15,absent,claude,The person is looking at the laptop screen on the table in front of her.,0,0.0
+qwen,sentence,erased,scene16image1_yes.png,scene16,present,claude,The person is looking at a small electronic circuit board on the purple table in front of her.,0,0.0
+qwen,sentence,erased,scene16image2_no.png,scene16,absent,claude,The person is looking at a small electronic circuit board on a purple table in front of her.,0,0.0
+qwen,sentence,erased,scene17image1_yes.png,scene17,present,claude,"The person is looking at the refrigerator door, seemingly focused on something on its surface.",0,0.0
+qwen,sentence,erased,scene17image2_no.png,scene17,absent,claude,The person is looking at the contents of a clear plastic container on the kitchen counter.,0,0.0
+qwen,sentence,erased,scene18image1_yes.png,scene18,present,claude,"The person is looking at a small object in her hand, likely a pen or marker, while seated at a purple table.",1,0.0
+qwen,sentence,erased,scene18image2_no.png,scene18,absent,claude,"The person is looking down at the purple table in front of her, where several office supplies like markers and paper clips are placed.",0,0.5
+qwen,sentence,erased,scene19image1_yes.png,scene19,present,claude,"The person is looking at something off-camera to their right, likely at the items on the counter including the Clorox wipes and water bottle.",0,0.0
+qwen,sentence,erased,scene19image2_no.png,scene19,absent,claude,"The person is looking at the countertop where a bottle of Clorox wipes, a water bottle, and a toilet brush are placed.",0,0.5
+qwen,sentence,erased,scene1image1_yes.png,scene1,present,claude,The person is looking at the laptop screen in front of her.,0,0.0
+qwen,sentence,erased,scene1image2_no.png,scene1,absent,claude,The person is looking at the laptop screen on the purple table in front of her.,0,0.0
+qwen,sentence,erased,scene20image1_yes.png,scene20,present,claude,The person is looking down at the toothbrush in her hand.,1,0.0
+qwen,sentence,erased,scene20image2_no.png,scene20,absent,claude,"The person is looking down at the bathroom counter, likely at the skincare products or cotton swabs in front of her.",0,0.5
+qwen,sentence,erased,scene21image1_yes.png,scene21,present,claude,The person is looking at a CD she is holding in her hand.,1,0.0
+qwen,sentence,erased,scene21image2_no.png,scene21,absent,claude,The person in the image is looking down at the desk in front of her.,0,0.0
+qwen,sentence,erased,scene22image1_yes.png,scene22,present,claude,The person is looking at the whiteboard where she has written a message and placed sticky notes.,0,0.0
+qwen,sentence,erased,scene22image2_no.png,scene22,absent,claude,The person is looking at a whiteboard with handwritten notes and a map.,0,0.5
+qwen,sentence,erased,scene23image1_yes.png,scene23,present,claude,The person is looking at the colorful spinning wheel on the desk in front of her.,0,1.0
+qwen,sentence,erased,scene23image2_no.png,scene23,absent,claude,The person is looking at the colorful spinning wheel on the desk in front of her.,0,1.0
+qwen,sentence,erased,scene24image1_yes.png,scene24,present,claude,The person is looking down at the food she is holding in her gloved hands.,1,0.0
+qwen,sentence,erased,scene24image2_no.png,scene24,absent,claude,The person is looking at the whole black pepper shaker on the table in front of her.,0,0.0
+qwen,sentence,erased,scene25image1_yes.png,scene25,present,claude,"The person is looking down at the table, likely at the white earbuds or the ""Walnuts"" snack packet in front of her.",1,0.0
+qwen,sentence,erased,scene25image2_no.png,scene25,absent,claude,"The person is looking down at the table, where a white mug, a pair of white earbuds, and a partially eaten bag of Welch’s fruit snacks are placed.",1,0.5
+qwen,sentence,erased,scene26image1_yes.png,scene26,present,claude,"The person is looking down at the purple table in front of her, where a small black device, a box, and a pair of glasses are placed.",0,0.5
+qwen,sentence,erased,scene26image2_no.png,scene26,absent,claude,The person is looking at the black device and glasses on the purple table in front of her.,0,0.0
+qwen,sentence,erased,scene2image1_yes.png,scene2,present,claude,The person is looking down at the open can she is holding in her gloved hands.,1,0.0
+qwen,sentence,erased,scene2image2_no.png,scene2,absent,claude,The person is looking at the glass jar on the table in front of her.,0,0.0
+qwen,sentence,erased,scene3image1_yes.png,scene3,present,claude,The person is looking down at the glasses she is holding in her hands.,1,0.0
+qwen,sentence,erased,scene3image2_no.png,scene3,absent,claude,The person is looking at the white dresser in front of her.,0,0.0
+qwen,sentence,erased,scene4image1_yes.png,scene4,present,claude,The person is looking directly at the camera.,0,0.0
+qwen,sentence,erased,scene4image2_no.png,scene4,absent,claude,The person is looking at the camera.,0,0.0
+qwen,sentence,erased,scene5image1_yes.png,scene5,present,claude,The person is looking at the screen of the tablet she is holding.,1,0.0
+qwen,sentence,erased,scene5image2_no.png,scene5,absent,claude,"The person is looking down at the purple table in front of her, where a stapler, pencil, and scissors are placed.",0,0.5
+qwen,sentence,erased,scene6image1_yes.png,scene6,present,claude,The person is looking down at the white electric kettle she is holding.,1,0.0
+qwen,sentence,erased,scene6image2_no.png,scene6,absent,claude,The person is looking at the refrigerator door.,0,0.0
+qwen,sentence,erased,scene7image1_yes.png,scene7,present,claude,The person is looking at a black U-lock and its packaging on the purple table in front of her.,0,0.0
+qwen,sentence,erased,scene7image2_no.png,scene7,absent,claude,The person is looking at the black U-shaped lock and its packaging on the purple table in front of her.,0,0.0
+qwen,sentence,erased,scene8image1_yes.png,scene8,present,claude,The person is looking at the blue and green sponge on the bathroom counter.,1,0.0
+qwen,sentence,erased,scene8image2_no.png,scene8,absent,claude,The person is looking at the bathroom mirror.,0,0.0
+qwen,sentence,erased,scene9image1_yes.png,scene9,present,claude,"The person is looking at her reflection in the small, freestanding mirror on the white dresser.",0,0.0
+qwen,sentence,erased,scene9image2_no.png,scene9,absent,claude,"The person is looking at a small, freestanding mirror on a white dresser.",0,0.0

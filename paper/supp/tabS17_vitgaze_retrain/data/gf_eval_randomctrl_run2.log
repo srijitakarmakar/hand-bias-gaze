@@ -1,0 +1,4 @@
+== randomctrl_run2 (vitgaze_retrain/checkpoints/randomctrl_run2/model_final.pth) Sat Nov 14 04:05:41 AM EST 2026
+  return old_import(name, globals, locals, fromlist=fromlist, level=level)
+|AUC   |min dist|avg dist|
+|0.9490|0.0510  |0.1091  |

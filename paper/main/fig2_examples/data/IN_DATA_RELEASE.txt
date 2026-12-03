@@ -1,0 +1,31 @@
+# Files this item reads that are not in the code repository (images, heatmap archives, files > 20 MB,
+# copies of the GazeFollow annotation files; rebuild those with pipeline/5_training_data_intervention/splits/make_splits.py).
+# They are in the data release; paths are relative to this item folder.
+data/gwi_bgpatch/original/scene21image1_yes.png	0.7 MB
+data/gwi_bgpatch/p1/scene21image1_yes.png	0.7 MB
+data/gwi_erasure_v3/erased/scene21image1_yes.png	0.7 MB
+data/gwi_erasure_v3/original/scene21image1_yes.png	0.7 MB
+data/gwi_erasure_v3/repaste/scene21image1_yes.png	0.7 MB
+data/gwi_gradient_h/dx+0350/scene21image1_yes.png	0.7 MB
+data/gwi_shift_v4/v3_100/scene21image1_yes.png	0.7 MB
+data/gwi_shift_v4/v3_220/scene21image1_yes.png	0.7 MB
+data/results_v5/bgpatch/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v5/bgpatch/heatmaps_page_vitb.npz	0.0 MB
+data/results_v5/erasure_hm/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v5/erasure_hm/heatmaps_page_vitb.npz	0.0 MB
+data/results_v5/grad_h/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v5/grad_h/heatmaps_page_vitb.npz	0.0 MB
+data/results_v5/r1/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v5/r1/heatmaps_page_vitb.npz	0.0 MB
+data/results_v6/bgpatch/heatmaps_chong.npz	0.0 MB
+data/results_v6/bgpatch/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/bgpatch/heatmaps_vitgaze.npz	13.8 MB
+data/results_v6/erasure_hm/heatmaps_chong.npz	0.0 MB
+data/results_v6/erasure_hm/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/erasure_hm/heatmaps_vitgaze.npz	10.4 MB
+data/results_v6/grad_h/heatmaps_chong.npz	0.0 MB
+data/results_v6/grad_h/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/grad_h/heatmaps_vitgaze.npz	47.5 MB
+data/results_v6/r1/heatmaps_chong.npz	0.0 MB
+data/results_v6/r1/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/r1/heatmaps_vitgaze.npz	23.7 MB

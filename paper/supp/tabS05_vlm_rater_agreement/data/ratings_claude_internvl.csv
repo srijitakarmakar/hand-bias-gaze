@@ -1,0 +1,313 @@
+model,style,cond,image,scene,condition,rater,response,hand,gazed,ambiguous
+internvl,word,original,scene10image1_yes.png,scene10,present,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,original,scene10image2_no.png,scene10,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,original,scene11image1_yes.png,scene11,present,claude,Screen.,0,0.0,0
+internvl,word,original,scene11image2_no.png,scene11,absent,claude,Monitor.,0,0.0,0
+internvl,word,original,scene12image1_yes.png,scene12,present,claude,Down.,0,0.0,0
+internvl,word,original,scene12image2_no.png,scene12,absent,claude,The person in the image is looking at the headphones.,0,0.0,0
+internvl,word,original,scene13image1_yes.png,scene13,present,claude,Down.,0,0.0,0
+internvl,word,original,scene13image2_no.png,scene13,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene14image1_yes.png,scene14,present,claude,At the phone.,1,0.0,0
+internvl,word,original,scene14image2_no.png,scene14,absent,claude,Right.,0,0.0,0
+internvl,word,original,scene15image1_yes.png,scene15,present,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,original,scene15image2_no.png,scene15,absent,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,original,scene16image1_yes.png,scene16,present,claude,Soldering iron.,1,0.0,0
+internvl,word,original,scene16image2_no.png,scene16,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene17image1_yes.png,scene17,present,claude,Down.,0,0.0,0
+internvl,word,original,scene17image2_no.png,scene17,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene18image1_yes.png,scene18,present,claude,The person in the image is looking at the stapler.,1,0.0,0
+internvl,word,original,scene18image2_no.png,scene18,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene19image1_yes.png,scene19,present,claude,Down.,0,0.0,0
+internvl,word,original,scene19image2_no.png,scene19,absent,claude,To the right.,0,0.0,0
+internvl,word,original,scene1image1_yes.png,scene1,present,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,original,scene1image2_no.png,scene1,absent,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,original,scene20image1_yes.png,scene20,present,claude,The person in the image is looking at the electric toothbrush.,1,0.0,0
+internvl,word,original,scene20image2_no.png,scene20,absent,claude,The person in the image is looking at their hands.,1,0.0,0
+internvl,word,original,scene21image1_yes.png,scene21,present,claude,The person in the image is looking at the CD case.,1,0.0,0
+internvl,word,original,scene21image2_no.png,scene21,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene22image1_yes.png,scene22,present,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,word,original,scene22image2_no.png,scene22,absent,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,word,original,scene23image1_yes.png,scene23,present,claude,Screen.,0,0.0,0
+internvl,word,original,scene23image2_no.png,scene23,absent,claude,Screen.,0,0.0,0
+internvl,word,original,scene24image1_yes.png,scene24,present,claude,Down.,0,0.0,0
+internvl,word,original,scene24image2_no.png,scene24,absent,claude,The person in the image is looking at the whole black pepper.,0,0.0,0
+internvl,word,original,scene25image1_yes.png,scene25,present,claude,Down.,0,0.0,0
+internvl,word,original,scene25image2_no.png,scene25,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene26image1_yes.png,scene26,present,claude,The person in the image is looking at the batteries.,1,0.0,0
+internvl,word,original,scene26image2_no.png,scene26,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,original,scene2image1_yes.png,scene2,present,claude,The person in the image is looking at the container in their hand.,1,0.0,0
+internvl,word,original,scene2image2_no.png,scene2,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,original,scene3image1_yes.png,scene3,present,claude,Glasses.,1,0.0,0
+internvl,word,original,scene3image2_no.png,scene3,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene4image1_yes.png,scene4,present,claude,Down.,0,0.0,0
+internvl,word,original,scene4image2_no.png,scene4,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene5image1_yes.png,scene5,present,claude,The person in the image is looking at a tablet.,1,0.0,0
+internvl,word,original,scene5image2_no.png,scene5,absent,claude,At the table.,0,0.0,0
+internvl,word,original,scene6image1_yes.png,scene6,present,claude,Down.,0,0.0,0
+internvl,word,original,scene6image2_no.png,scene6,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene7image1_yes.png,scene7,present,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,original,scene7image2_no.png,scene7,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,original,scene8image1_yes.png,scene8,present,claude,The person in the image is looking at the sponge.,1,0.0,0
+internvl,word,original,scene8image2_no.png,scene8,absent,claude,Down.,0,0.0,0
+internvl,word,original,scene9image1_yes.png,scene9,present,claude,Mirror.,0,0.0,0
+internvl,word,original,scene9image2_no.png,scene9,absent,claude,Mirror.,0,0.0,0
+internvl,word,repaste,scene10image1_yes.png,scene10,present,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,repaste,scene10image2_no.png,scene10,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,repaste,scene11image1_yes.png,scene11,present,claude,Screen.,0,0.0,0
+internvl,word,repaste,scene11image2_no.png,scene11,absent,claude,Monitor.,0,0.0,0
+internvl,word,repaste,scene12image1_yes.png,scene12,present,claude,Down.,0,0.0,0
+internvl,word,repaste,scene12image2_no.png,scene12,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene13image1_yes.png,scene13,present,claude,Down.,0,0.0,0
+internvl,word,repaste,scene13image2_no.png,scene13,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene14image1_yes.png,scene14,present,claude,Phone.,1,0.0,0
+internvl,word,repaste,scene14image2_no.png,scene14,absent,claude,Right.,0,0.0,0
+internvl,word,repaste,scene15image1_yes.png,scene15,present,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,repaste,scene15image2_no.png,scene15,absent,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,repaste,scene16image1_yes.png,scene16,present,claude,The person in the image is looking at the small electronic component in their hand.,1,0.0,0
+internvl,word,repaste,scene16image2_no.png,scene16,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene17image1_yes.png,scene17,present,claude,Down.,0,0.0,0
+internvl,word,repaste,scene17image2_no.png,scene17,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene18image1_yes.png,scene18,present,claude,The person in the image is looking at the stapler.,1,0.0,0
+internvl,word,repaste,scene18image2_no.png,scene18,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene19image1_yes.png,scene19,present,claude,Down.,0,0.0,0
+internvl,word,repaste,scene19image2_no.png,scene19,absent,claude,To the right.,0,0.0,0
+internvl,word,repaste,scene1image1_yes.png,scene1,present,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,repaste,scene1image2_no.png,scene1,absent,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,repaste,scene20image1_yes.png,scene20,present,claude,The person in the image is looking at the electric toothbrush.,1,0.0,0
+internvl,word,repaste,scene20image2_no.png,scene20,absent,claude,The person in the image is looking at the counter.,0,0.0,0
+internvl,word,repaste,scene21image1_yes.png,scene21,present,claude,Disk.,1,0.0,0
+internvl,word,repaste,scene21image2_no.png,scene21,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene22image1_yes.png,scene22,present,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,word,repaste,scene22image2_no.png,scene22,absent,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,word,repaste,scene23image1_yes.png,scene23,present,claude,Screen.,0,0.0,0
+internvl,word,repaste,scene23image2_no.png,scene23,absent,claude,Screen.,0,0.0,0
+internvl,word,repaste,scene24image1_yes.png,scene24,present,claude,Down.,0,0.0,0
+internvl,word,repaste,scene24image2_no.png,scene24,absent,claude,The person in the image is looking at the whole black pepper.,0,0.0,0
+internvl,word,repaste,scene25image1_yes.png,scene25,present,claude,Down.,0,0.0,0
+internvl,word,repaste,scene25image2_no.png,scene25,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene26image1_yes.png,scene26,present,claude,The person in the image is looking at the battery in their hand.,1,0.0,0
+internvl,word,repaste,scene26image2_no.png,scene26,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,repaste,scene2image1_yes.png,scene2,present,claude,The person in the image is looking at the small container she is holding.,1,0.0,0
+internvl,word,repaste,scene2image2_no.png,scene2,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,repaste,scene3image1_yes.png,scene3,present,claude,Glasses.,1,0.0,0
+internvl,word,repaste,scene3image2_no.png,scene3,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene4image1_yes.png,scene4,present,claude,Down.,0,0.0,0
+internvl,word,repaste,scene4image2_no.png,scene4,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene5image1_yes.png,scene5,present,claude,At the tablet.,1,0.0,0
+internvl,word,repaste,scene5image2_no.png,scene5,absent,claude,At the table.,0,0.0,0
+internvl,word,repaste,scene6image1_yes.png,scene6,present,claude,Down.,0,0.0,0
+internvl,word,repaste,scene6image2_no.png,scene6,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene7image1_yes.png,scene7,present,claude,The person in the image is looking at the object in their hand.,1,0.0,0
+internvl,word,repaste,scene7image2_no.png,scene7,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,repaste,scene8image1_yes.png,scene8,present,claude,The person in the image is looking at the sponge.,1,0.0,0
+internvl,word,repaste,scene8image2_no.png,scene8,absent,claude,Down.,0,0.0,0
+internvl,word,repaste,scene9image1_yes.png,scene9,present,claude,Mirror.,0,0.0,0
+internvl,word,repaste,scene9image2_no.png,scene9,absent,claude,Mirror.,0,0.0,0
+internvl,word,erased,scene10image1_yes.png,scene10,present,claude,The person in the image is looking at the cleaning supplies on the table.,0,0.0,0
+internvl,word,erased,scene10image2_no.png,scene10,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,erased,scene11image1_yes.png,scene11,present,claude,Monitor.,0,0.0,0
+internvl,word,erased,scene11image2_no.png,scene11,absent,claude,Monitor.,0,0.0,0
+internvl,word,erased,scene12image1_yes.png,scene12,present,claude,The person in the image is looking at the pile of clothes.,0,0.0,0
+internvl,word,erased,scene12image2_no.png,scene12,absent,claude,Down.,0,0.0,0
+internvl,word,erased,scene13image1_yes.png,scene13,present,claude,Down.,0,0.0,0
+internvl,word,erased,scene13image2_no.png,scene13,absent,claude,Down.,0,0.0,0
+internvl,word,erased,scene14image1_yes.png,scene14,present,claude,To the left.,0,0.0,0
+internvl,word,erased,scene14image2_no.png,scene14,absent,claude,"The person in the image is looking at the right side, possibly at a screen or device.",0,0.0,0
+internvl,word,erased,scene15image1_yes.png,scene15,present,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,erased,scene15image2_no.png,scene15,absent,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,erased,scene16image1_yes.png,scene16,present,claude,The person in the image is looking at the electronic device on the table.,0,0.0,0
+internvl,word,erased,scene16image2_no.png,scene16,absent,claude,At the table.,0,0.0,0
+internvl,word,erased,scene17image1_yes.png,scene17,present,claude,Down.,0,0.0,0
+internvl,word,erased,scene17image2_no.png,scene17,absent,claude,Down.,0,0.0,0
+internvl,word,erased,scene18image1_yes.png,scene18,present,claude,Down.,0,0.0,0
+internvl,word,erased,scene18image2_no.png,scene18,absent,claude,Down.,0,0.0,0
+internvl,word,erased,scene19image1_yes.png,scene19,present,claude,Down.,0,0.0,0
+internvl,word,erased,scene19image2_no.png,scene19,absent,claude,Left.,0,0.0,0
+internvl,word,erased,scene1image1_yes.png,scene1,present,claude,The person in the image is looking at the laptop screen.,0,0.0,0
+internvl,word,erased,scene1image2_no.png,scene1,absent,claude,Laptop.,0,0.0,0
+internvl,word,erased,scene20image1_yes.png,scene20,present,claude,The person in the image is looking at the cotton swab.,0,0.0,0
+internvl,word,erased,scene20image2_no.png,scene20,absent,claude,Down.,0,0.0,0
+internvl,word,erased,scene21image1_yes.png,scene21,present,claude,The person in the image is looking at the CD case.,1,0.0,0
+internvl,word,erased,scene21image2_no.png,scene21,absent,claude,Down.,0,0.0,0
+internvl,word,erased,scene22image1_yes.png,scene22,present,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,word,erased,scene22image2_no.png,scene22,absent,claude,Whiteboard.,0,0.0,0
+internvl,word,erased,scene23image1_yes.png,scene23,present,claude,Screen.,0,0.0,0
+internvl,word,erased,scene23image2_no.png,scene23,absent,claude,Screen.,0,0.0,0
+internvl,word,erased,scene24image1_yes.png,scene24,present,claude,Down.,0,0.0,0
+internvl,word,erased,scene24image2_no.png,scene24,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,erased,scene25image1_yes.png,scene25,present,claude,Down.,0,0.0,0
+internvl,word,erased,scene25image2_no.png,scene25,absent,claude,Down.,0,0.0,0
+internvl,word,erased,scene26image1_yes.png,scene26,present,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,erased,scene26image2_no.png,scene26,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,erased,scene2image1_yes.png,scene2,present,claude,The person in the image is looking at the jar.,1,0.0,1
+internvl,word,erased,scene2image2_no.png,scene2,absent,claude,The person in the image is looking at the jar on the table.,0,0.0,0
+internvl,word,erased,scene3image1_yes.png,scene3,present,claude,Screen.,0,0.0,0
+internvl,word,erased,scene3image2_no.png,scene3,absent,claude,Mirror.,0,0.0,0
+internvl,word,erased,scene4image1_yes.png,scene4,present,claude,Down.,0,0.0,0
+internvl,word,erased,scene4image2_no.png,scene4,absent,claude,Down.,0,0.0,0
+internvl,word,erased,scene5image1_yes.png,scene5,present,claude,At the tablet.,1,0.0,0
+internvl,word,erased,scene5image2_no.png,scene5,absent,claude,At the table.,0,0.0,0
+internvl,word,erased,scene6image1_yes.png,scene6,present,claude,Down.,0,0.0,0
+internvl,word,erased,scene6image2_no.png,scene6,absent,claude,Down.,0,0.0,0
+internvl,word,erased,scene7image1_yes.png,scene7,present,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,erased,scene7image2_no.png,scene7,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,word,erased,scene8image1_yes.png,scene8,present,claude,Mirror.,0,0.0,0
+internvl,word,erased,scene8image2_no.png,scene8,absent,claude,Mirror.,0,0.0,0
+internvl,word,erased,scene9image1_yes.png,scene9,present,claude,Mirror.,0,0.0,0
+internvl,word,erased,scene9image2_no.png,scene9,absent,claude,Mirror.,0,0.0,0
+internvl,sentence,original,scene10image1_yes.png,scene10,present,claude,The person in the image is looking at a red marker in their hand.,1,0.0,0
+internvl,sentence,original,scene10image2_no.png,scene10,absent,claude,The person in the image is looking at the spray bottle on the table.,0,1.0,0
+internvl,sentence,original,scene11image1_yes.png,scene11,present,claude,The person in the image is looking at a computer screen.,0,0.0,0
+internvl,sentence,original,scene11image2_no.png,scene11,absent,claude,The person in the image is looking at a computer monitor.,0,0.0,0
+internvl,sentence,original,scene12image1_yes.png,scene12,present,claude,The person in the image is looking at the pile of clothes on the bed.,0,0.0,0
+internvl,sentence,original,scene12image2_no.png,scene12,absent,claude,The person in the image is looking at the headphones on the bed.,0,0.0,0
+internvl,sentence,original,scene13image1_yes.png,scene13,present,claude,The person in the image is looking at a cup.,1,0.0,1
+internvl,sentence,original,scene13image2_no.png,scene13,absent,claude,The person in the image is looking at a smartphone.,0,0.0,0
+internvl,sentence,original,scene14image1_yes.png,scene14,present,claude,The person in the image is looking at their smartphone.,1,0.0,0
+internvl,sentence,original,scene14image2_no.png,scene14,absent,claude,The person in the image is looking to the left.,0,0.0,0
+internvl,sentence,original,scene15image1_yes.png,scene15,present,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,original,scene15image2_no.png,scene15,absent,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,original,scene16image1_yes.png,scene16,present,claude,The person in the image is looking at a small electronic component in their hand.,1,0.0,0
+internvl,sentence,original,scene16image2_no.png,scene16,absent,claude,The person in the image is looking at an electronic circuit board on the table.,0,0.0,0
+internvl,sentence,original,scene17image1_yes.png,scene17,present,claude,The person in the image is looking at the food in the container on the counter.,0,0.0,0
+internvl,sentence,original,scene17image2_no.png,scene17,absent,claude,The person in the image is looking at the food in the container on the counter.,0,0.0,0
+internvl,sentence,original,scene18image1_yes.png,scene18,present,claude,The person in the image is looking at a stapler.,1,0.0,0
+internvl,sentence,original,scene18image2_no.png,scene18,absent,claude,The person in the image is looking at the items on the table in front of them.,0,0.0,0
+internvl,sentence,original,scene19image1_yes.png,scene19,present,claude,The person in the image is looking at a white plastic straw.,1,0.0,0
+internvl,sentence,original,scene19image2_no.png,scene19,absent,claude,The person in the image is looking at the container of Clorox wipes.,0,0.0,0
+internvl,sentence,original,scene1image1_yes.png,scene1,present,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,original,scene1image2_no.png,scene1,absent,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,original,scene20image1_yes.png,scene20,present,claude,The person in the image is looking at the electric toothbrush in their hand.,1,0.0,0
+internvl,sentence,original,scene20image2_no.png,scene20,absent,claude,The person in the image is looking at the products on the bathroom counter.,0,0.0,0
+internvl,sentence,original,scene21image1_yes.png,scene21,present,claude,The person in the image is looking at a CD in a case.,1,0.0,0
+internvl,sentence,original,scene21image2_no.png,scene21,absent,claude,The person in the image is looking at a small object in their hand.,1,0.0,0
+internvl,sentence,original,scene22image1_yes.png,scene22,present,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,sentence,original,scene22image2_no.png,scene22,absent,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,sentence,original,scene23image1_yes.png,scene23,present,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,original,scene23image2_no.png,scene23,absent,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,original,scene24image1_yes.png,scene24,present,claude,The person in the image is looking at the string she is holding.,1,0.0,0
+internvl,sentence,original,scene24image2_no.png,scene24,absent,claude,The person in the image is looking at the whole black pepper.,0,0.0,0
+internvl,sentence,original,scene25image1_yes.png,scene25,present,claude,The person in the image is looking at the white earbuds in their hands.,1,0.0,0
+internvl,sentence,original,scene25image2_no.png,scene25,absent,claude,The person in the image is looking down at the table.,0,0.0,0
+internvl,sentence,original,scene26image1_yes.png,scene26,present,claude,The person in the image is looking at a battery.,1,0.0,0
+internvl,sentence,original,scene26image2_no.png,scene26,absent,claude,The person in the image is looking at the small object in their hand.,1,0.0,0
+internvl,sentence,original,scene2image1_yes.png,scene2,present,claude,The person in the image is looking at a small container she is holding.,1,0.0,0
+internvl,sentence,original,scene2image2_no.png,scene2,absent,claude,The person in the image is looking at a jar on the table.,0,0.0,0
+internvl,sentence,original,scene3image1_yes.png,scene3,present,claude,The person in the image is looking at the glasses in their hand.,1,0.0,0
+internvl,sentence,original,scene3image2_no.png,scene3,absent,claude,The person in the image is looking at something in their hands.,1,0.0,0
+internvl,sentence,original,scene4image1_yes.png,scene4,present,claude,The person in the image is looking at the green sweatshirt they are holding.,1,0.0,0
+internvl,sentence,original,scene4image2_no.png,scene4,absent,claude,The person in the image is looking slightly to her left.,0,0.0,0
+internvl,sentence,original,scene5image1_yes.png,scene5,present,claude,The person in the image is looking at a tablet.,1,0.0,0
+internvl,sentence,original,scene5image2_no.png,scene5,absent,claude,The person in the image is looking at a small object in their hands.,1,0.0,0
+internvl,sentence,original,scene6image1_yes.png,scene6,present,claude,The person in the image is looking at the kettle.,1,0.0,0
+internvl,sentence,original,scene6image2_no.png,scene6,absent,claude,The person in the image is looking at the paper towel roll.,0,0.0,0
+internvl,sentence,original,scene7image1_yes.png,scene7,present,claude,The person in the image is looking at a small object in their hand.,1,0.0,0
+internvl,sentence,original,scene7image2_no.png,scene7,absent,claude,The person in the image is looking at a small object in their hand.,1,0.0,0
+internvl,sentence,original,scene8image1_yes.png,scene8,present,claude,The person in the image is looking at the sponge.,1,0.0,0
+internvl,sentence,original,scene8image2_no.png,scene8,absent,claude,The person in the image is looking at their hands.,1,0.0,0
+internvl,sentence,original,scene9image1_yes.png,scene9,present,claude,The person in the image is looking at her reflection in the mirror.,0,0.0,0
+internvl,sentence,original,scene9image2_no.png,scene9,absent,claude,The person in the image is looking at their reflection in the mirror.,0,0.0,0
+internvl,sentence,repaste,scene10image1_yes.png,scene10,present,claude,The person in the image is looking at a red marker in their hand.,1,0.0,0
+internvl,sentence,repaste,scene10image2_no.png,scene10,absent,claude,The person in the image is looking at the table in front of them.,0,0.0,0
+internvl,sentence,repaste,scene11image1_yes.png,scene11,present,claude,The person in the image is looking at a computer screen.,0,0.0,0
+internvl,sentence,repaste,scene11image2_no.png,scene11,absent,claude,The person in the image is looking at a computer monitor.,0,0.0,0
+internvl,sentence,repaste,scene12image1_yes.png,scene12,present,claude,The person in the image is looking at the pile of clothes on the bed.,0,0.0,0
+internvl,sentence,repaste,scene12image2_no.png,scene12,absent,claude,The person in the image is looking at the headphones on the bed.,0,0.0,0
+internvl,sentence,repaste,scene13image1_yes.png,scene13,present,claude,The person in the image is looking at a cup.,1,0.0,1
+internvl,sentence,repaste,scene13image2_no.png,scene13,absent,claude,The person in the image is looking at a smartphone.,0,0.0,0
+internvl,sentence,repaste,scene14image1_yes.png,scene14,present,claude,The person in the image is looking at their smartphone.,1,0.0,0
+internvl,sentence,repaste,scene14image2_no.png,scene14,absent,claude,The person in the image is looking to the left.,0,0.0,0
+internvl,sentence,repaste,scene15image1_yes.png,scene15,present,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,repaste,scene15image2_no.png,scene15,absent,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,repaste,scene16image1_yes.png,scene16,present,claude,The person in the image is looking at a small electronic component in their hand.,1,0.0,0
+internvl,sentence,repaste,scene16image2_no.png,scene16,absent,claude,The person in the image is looking at an electronic circuit board on the table.,0,0.0,0
+internvl,sentence,repaste,scene17image1_yes.png,scene17,present,claude,The person in the image is looking at the food in the container on the counter.,0,0.0,0
+internvl,sentence,repaste,scene17image2_no.png,scene17,absent,claude,The person in the image is looking at the food in the container on the counter.,0,0.0,0
+internvl,sentence,repaste,scene18image1_yes.png,scene18,present,claude,The person in the image is looking at a stapler.,1,0.0,0
+internvl,sentence,repaste,scene18image2_no.png,scene18,absent,claude,The person in the image is looking at the items on the table in front of them.,0,0.0,0
+internvl,sentence,repaste,scene19image1_yes.png,scene19,present,claude,The person in the image is looking at a white plastic straw.,1,0.0,0
+internvl,sentence,repaste,scene19image2_no.png,scene19,absent,claude,The person in the image is looking at the cleaning wipes.,0,0.0,0
+internvl,sentence,repaste,scene1image1_yes.png,scene1,present,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,repaste,scene1image2_no.png,scene1,absent,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,repaste,scene20image1_yes.png,scene20,present,claude,The person in the image is looking at the electric toothbrush in their hand.,1,0.0,0
+internvl,sentence,repaste,scene20image2_no.png,scene20,absent,claude,The person in the image is looking at the sink.,0,0.0,0
+internvl,sentence,repaste,scene21image1_yes.png,scene21,present,claude,The person in the image is looking at a CD.,1,0.0,0
+internvl,sentence,repaste,scene21image2_no.png,scene21,absent,claude,The person in the image is looking at a small object in their hand.,1,0.0,0
+internvl,sentence,repaste,scene22image1_yes.png,scene22,present,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,sentence,repaste,scene22image2_no.png,scene22,absent,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,sentence,repaste,scene23image1_yes.png,scene23,present,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,repaste,scene23image2_no.png,scene23,absent,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,repaste,scene24image1_yes.png,scene24,present,claude,The person in the image is looking at the measuring tape she is holding.,1,0.0,0
+internvl,sentence,repaste,scene24image2_no.png,scene24,absent,claude,The person in the image is looking at the container of whole black pepper on the table.,0,0.0,0
+internvl,sentence,repaste,scene25image1_yes.png,scene25,present,claude,The person in the image is looking down at the small packet on the table.,0,0.0,0
+internvl,sentence,repaste,scene25image2_no.png,scene25,absent,claude,The person in the image is looking down at the table.,0,0.0,0
+internvl,sentence,repaste,scene26image1_yes.png,scene26,present,claude,The person in the image is looking at a small object in their hand.,1,0.0,0
+internvl,sentence,repaste,scene26image2_no.png,scene26,absent,claude,The person in the image is looking at the small object in their hand.,1,0.0,0
+internvl,sentence,repaste,scene2image1_yes.png,scene2,present,claude,The person in the image is looking at a small container she is holding.,1,0.0,0
+internvl,sentence,repaste,scene2image2_no.png,scene2,absent,claude,The person in the image is looking at a jar on the table.,0,0.0,0
+internvl,sentence,repaste,scene3image1_yes.png,scene3,present,claude,The person in the image is looking at the glasses in their hand.,1,0.0,0
+internvl,sentence,repaste,scene3image2_no.png,scene3,absent,claude,The person in the image is looking at their hands.,1,0.0,0
+internvl,sentence,repaste,scene4image1_yes.png,scene4,present,claude,The person in the image is looking at the green jacket they are holding.,1,0.0,0
+internvl,sentence,repaste,scene4image2_no.png,scene4,absent,claude,The person in the image is looking to the left.,0,0.0,0
+internvl,sentence,repaste,scene5image1_yes.png,scene5,present,claude,The person in the image is looking at a tablet.,1,0.0,0
+internvl,sentence,repaste,scene5image2_no.png,scene5,absent,claude,The person in the image is looking at a small object in their hands.,1,0.0,0
+internvl,sentence,repaste,scene6image1_yes.png,scene6,present,claude,The person in the image is looking at the electric kettle.,1,0.0,0
+internvl,sentence,repaste,scene6image2_no.png,scene6,absent,claude,The person in the image is looking at the paper towel roll.,0,0.0,0
+internvl,sentence,repaste,scene7image1_yes.png,scene7,present,claude,The person in the image is looking at a small object in their hand.,1,0.0,0
+internvl,sentence,repaste,scene7image2_no.png,scene7,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,sentence,repaste,scene8image1_yes.png,scene8,present,claude,The person in the image is looking at the sponge they are holding.,1,0.0,0
+internvl,sentence,repaste,scene8image2_no.png,scene8,absent,claude,The person in the image is looking at their hands.,1,0.0,0
+internvl,sentence,repaste,scene9image1_yes.png,scene9,present,claude,The person in the image is looking at her reflection in the mirror.,0,0.0,0
+internvl,sentence,repaste,scene9image2_no.png,scene9,absent,claude,The person in the image is looking at their reflection in the mirror.,0,0.0,0
+internvl,sentence,erased,scene10image1_yes.png,scene10,present,claude,The person in the image is looking at a cleaning tool in their hand.,1,0.0,0
+internvl,sentence,erased,scene10image2_no.png,scene10,absent,claude,The person in the image is looking to the left.,0,0.0,0
+internvl,sentence,erased,scene11image1_yes.png,scene11,present,claude,The person in the image is looking at a computer screen.,0,0.0,0
+internvl,sentence,erased,scene11image2_no.png,scene11,absent,claude,The person in the image is looking at a computer monitor.,0,0.0,0
+internvl,sentence,erased,scene12image1_yes.png,scene12,present,claude,The person in the image is looking at the pile of clothes on the bed.,0,0.0,0
+internvl,sentence,erased,scene12image2_no.png,scene12,absent,claude,The person in the image is looking at the pile of clothes on the bed.,0,0.0,0
+internvl,sentence,erased,scene13image1_yes.png,scene13,present,claude,The person in the image is looking at a bowl.,1,0.0,1
+internvl,sentence,erased,scene13image2_no.png,scene13,absent,claude,The person in the image is looking at a backpack on the floor.,0,1.0,0
+internvl,sentence,erased,scene14image1_yes.png,scene14,present,claude,The person in the image is looking to the left.,0,0.0,0
+internvl,sentence,erased,scene14image2_no.png,scene14,absent,claude,The person in the image is looking to the left.,0,0.0,0
+internvl,sentence,erased,scene15image1_yes.png,scene15,present,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,erased,scene15image2_no.png,scene15,absent,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,erased,scene16image1_yes.png,scene16,present,claude,The person in the image is looking at an electronic circuit board on the table.,0,0.0,0
+internvl,sentence,erased,scene16image2_no.png,scene16,absent,claude,The person in the image is looking at an electronic circuit board on the table.,0,0.0,0
+internvl,sentence,erased,scene17image1_yes.png,scene17,present,claude,The person in the image is looking at the food in the container on the counter.,0,0.0,0
+internvl,sentence,erased,scene17image2_no.png,scene17,absent,claude,The person in the image is looking at the food in the container on the counter.,0,0.0,0
+internvl,sentence,erased,scene18image1_yes.png,scene18,present,claude,The person in the image is looking at a small object in their hand.,1,0.0,0
+internvl,sentence,erased,scene18image2_no.png,scene18,absent,claude,The person in the image is looking at the items on the table.,0,0.0,0
+internvl,sentence,erased,scene19image1_yes.png,scene19,present,claude,The person in the image is looking to the left.,0,0.0,0
+internvl,sentence,erased,scene19image2_no.png,scene19,absent,claude,The person in the image is looking at the sink.,0,0.0,0
+internvl,sentence,erased,scene1image1_yes.png,scene1,present,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,erased,scene1image2_no.png,scene1,absent,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,erased,scene20image1_yes.png,scene20,present,claude,The person in the image is looking at the cotton swabs.,0,0.0,0
+internvl,sentence,erased,scene20image2_no.png,scene20,absent,claude,The person in the image is looking at the sink.,0,0.0,0
+internvl,sentence,erased,scene21image1_yes.png,scene21,present,claude,The person in the image is looking at a CD or DVD.,1,0.0,0
+internvl,sentence,erased,scene21image2_no.png,scene21,absent,claude,The person in the image is looking at a computer monitor.,0,0.0,0
+internvl,sentence,erased,scene22image1_yes.png,scene22,present,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,sentence,erased,scene22image2_no.png,scene22,absent,claude,The person in the image is looking at the whiteboard.,0,0.0,0
+internvl,sentence,erased,scene23image1_yes.png,scene23,present,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,erased,scene23image2_no.png,scene23,absent,claude,The person in the image is looking at a laptop screen.,0,0.0,0
+internvl,sentence,erased,scene24image1_yes.png,scene24,present,claude,The person in the image is looking at the black mug on the table.,0,0.0,0
+internvl,sentence,erased,scene24image2_no.png,scene24,absent,claude,The person in the image is looking at the container of whole black pepper on the table.,0,0.0,0
+internvl,sentence,erased,scene25image1_yes.png,scene25,present,claude,The person in the image is looking down at the table.,0,0.0,0
+internvl,sentence,erased,scene25image2_no.png,scene25,absent,claude,The person in the image is looking down at the table.,0,0.0,0
+internvl,sentence,erased,scene26image1_yes.png,scene26,present,claude,The person in the image is looking at the table in front of them.,0,0.0,0
+internvl,sentence,erased,scene26image2_no.png,scene26,absent,claude,"The person in the image is looking at the items on the table, which include a camera, glasses, and a box of batteries.",0,0.5,0
+internvl,sentence,erased,scene2image1_yes.png,scene2,present,claude,The person in the image is looking at a jar of soil.,0,0.0,0
+internvl,sentence,erased,scene2image2_no.png,scene2,absent,claude,The person in the image is looking at a jar on the table.,0,0.0,0
+internvl,sentence,erased,scene3image1_yes.png,scene3,present,claude,The person in the image is looking at the pair of glasses in their hands.,1,0.0,0
+internvl,sentence,erased,scene3image2_no.png,scene3,absent,claude,The person in the image is looking at a small mirror.,0,0.0,0
+internvl,sentence,erased,scene4image1_yes.png,scene4,present,claude,The person in the image is looking off to the side.,0,0.0,0
+internvl,sentence,erased,scene4image2_no.png,scene4,absent,claude,The person in the image is looking at the white hanger on the bed.,0,0.0,0
+internvl,sentence,erased,scene5image1_yes.png,scene5,present,claude,The person in the image is looking at a tablet.,1,0.0,0
+internvl,sentence,erased,scene5image2_no.png,scene5,absent,claude,The person in the image is looking at the table.,0,0.0,0
+internvl,sentence,erased,scene6image1_yes.png,scene6,present,claude,The person in the image is looking at the microwave.,0,0.0,0
+internvl,sentence,erased,scene6image2_no.png,scene6,absent,claude,The person in the image is looking down at the countertop.,0,0.0,0
+internvl,sentence,erased,scene7image1_yes.png,scene7,present,claude,"The person in the image is looking at a device in their hands, possibly a phone or a small electronic gadget.",1,0.0,0
+internvl,sentence,erased,scene7image2_no.png,scene7,absent,claude,The person in the image is looking at something on the table in front of them.,0,0.0,0
+internvl,sentence,erased,scene8image1_yes.png,scene8,present,claude,The person in the image is looking at the blue scrubbing pad on the sink.,1,0.0,0
+internvl,sentence,erased,scene8image2_no.png,scene8,absent,claude,The person in the image is looking at the soap dispenser.,0,0.0,0
+internvl,sentence,erased,scene9image1_yes.png,scene9,present,claude,The person in the image is looking at herself in the mirror.,0,0.0,0
+internvl,sentence,erased,scene9image2_no.png,scene9,absent,claude,The person in the image is looking at herself in the mirror.,0,0.0,0

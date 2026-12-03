@@ -1,0 +1,30 @@
+# Files this item reads that are not in the code repository (images, heatmap archives, files > 20 MB,
+# copies of the GazeFollow annotation files; rebuild those with pipeline/5_training_data_intervention/splits/make_splits.py).
+# They are in the data release; paths are relative to this item folder.
+data/results_v5/erasure_hm/heatmaps_gazelle_baseline.npz	0.4 MB
+data/results_v5/erasure_hm/heatmaps_gazelle_full.npz	0.4 MB
+data/results_v5/erasure_hm/heatmaps_gazelle_nohand.npz	0.4 MB
+data/results_v5/erasure_hm/heatmaps_gazelle_randomctrl.npz	0.4 MB
+data/results_v5/erasure_hm/heatmaps_page_vitb.npz	0.4 MB
+data/results_v5/erasure_hm/heatmaps_page_vithplus.npz	0.4 MB
+data/results_v5/erasure_hm/heatmaps_page_vits.npz	0.4 MB
+data/results_v6/erasure_hm/heatmaps_chong.npz	0.2 MB
+data/results_v6/erasure_hm/heatmaps_gazeanywhere_native.npz	0.4 MB
+data/results_v6/erasure_hm/heatmaps_gazelle_full_seed1.npz	0.4 MB
+data/results_v6/erasure_hm/heatmaps_gazelle_nohand_seed1.npz	0.4 MB
+data/results_v6/erasure_hm/heatmaps_gazelle_randomctrl_seed1.npz	0.4 MB
+data/results_v6/erasure_hm/heatmaps_sharingan.npz	0.4 MB
+data/results_v6/erasure_hm/heatmaps_vitgaze.npz	10.4 MB
+data/results_v6/gf_test/heatmaps_chong.npz	5.4 MB
+data/results_v6/gf_test/heatmaps_gazelle_baseline.npz	10.6 MB
+data/results_v6/gf_test/heatmaps_gazelle_full.npz	10.4 MB
+data/results_v6/gf_test/heatmaps_gazelle_full_seed1.npz	10.4 MB
+data/results_v6/gf_test/heatmaps_gazelle_nohand.npz	10.7 MB
+data/results_v6/gf_test/heatmaps_gazelle_nohand_seed1.npz	10.7 MB
+data/results_v6/gf_test/heatmaps_gazelle_randomctrl.npz	10.6 MB
+data/results_v6/gf_test/heatmaps_gazelle_randomctrl_seed1.npz	10.4 MB
+data/results_v6/gf_test/heatmaps_page_vitb.npz	10.1 MB
+data/results_v6/gf_test/heatmaps_page_vithplus.npz	10.4 MB
+data/results_v6/gf_test/heatmaps_page_vits.npz	10.2 MB
+data/results_v6/gf_test/heatmaps_sharingan.npz	12.3 MB
+data/splits/full/test_preprocessed.json	3.3 MB

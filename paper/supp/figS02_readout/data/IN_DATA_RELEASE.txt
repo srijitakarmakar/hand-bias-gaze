@@ -1,0 +1,7 @@
+# Files this item reads that are not in the code repository (images, heatmap archives, files > 20 MB,
+# copies of the GazeFollow annotation files; rebuild those with pipeline/5_training_data_intervention/splits/make_splits.py).
+# They are in the data release; paths are relative to this item folder.
+data/gwi_erasure_v3/original/scene20image1_yes.png	0.6 MB
+data/gwi_erasure_v3/repaste/scene25image1_yes.png	0.6 MB
+data/results_v6/erasure_hm/heatmaps_chong.npz	0.0 MB
+data/results_v6/erasure_hm/heatmaps_gazeanywhere_native.npz	0.4 MB

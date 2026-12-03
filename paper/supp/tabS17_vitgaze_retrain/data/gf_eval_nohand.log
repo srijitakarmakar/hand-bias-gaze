@@ -1,0 +1,4 @@
+== nohand (vitgaze_retrain/checkpoints/nohand/model_final.pth) Fri Nov 13 03:09:50 PM EST 2026
+  return old_import(name, globals, locals, fromlist=fromlist, level=level)
+|AUC   |min dist|avg dist|
+|0.9485|0.0602  |0.1179  |

@@ -1,0 +1,31 @@
+% Table 1. Hand bias on the original GWI photographs
+% Extracted from the paper's LaTeX source, sec/4_results.tex (label tab:bias).
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l ccc c}
+\toprule
+& \multicolumn{3}{c}{Point on the hand (\%)} & Heatmap \\
+\cmidrule(lr){2-4}
+Model & all & held & empty & share (\%) \\
+\midrule
+Gaze-LLE~\cite{ryan2025gazelle}        & 63 & 73 & 54 & 37 \\
+ViTGaze~\cite{song2024vitgaze}         & 40 & 54 & 27 & 22 \\
+GazeAnywhere~\cite{cao2026anygaze}     & 27 & 35 & 19 & 12 \\
+Chong~\cite{chong2020detecting}        & 25 & 27 & 23 & 13 \\
+Sharingan~\cite{tafasca2024sharingan}  & 23 & 27 & 19 & 16 \\
+PAGE ViT-S~\cite{page2026}             & 15 & 23 & 8 & 11 \\
+PAGE ViT-H+~\cite{page2026}            & 15 & 27 & 4 & 11 \\
+PAGE ViT-B~\cite{page2026}             & 6 & 12 & 0 & 5 \\
+\midrule
+Qwen3-VL~\cite{bai2025qwen3vl}         & 42 & 62 & 23 & -- \\
+InternVL3~\cite{zhu2025internvl3}      & 48 & 69 & 27 & -- \\
+\midrule
+Humans ($n{=}225$)                     & 0.7 & 1.2 & 0.2 & -- \\
+Chance                                 & 5.9 & & & 5.9 \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Hand bias on the original GWI photographs} (52; 26 with an object held, 26 with an empty hand). \emph{Point}: percentage of photographs in which the predicted gaze point (the center of the highest-valued heatmap cell) lies in the hand box; for VLMs, percentage of one-sentence answers that name the hand or the held object, rated blind by an author (agreement with a second, LLM rater: Cohen's $\kappa{=}0.97$~\cite{cohen1960kappa}); for humans, percentage of the 5,850 judgments (lab and online studies pooled; separately in Table~\ref{tab:supp-human}). \emph{Heatmap share}: mean share of the heatmap inside the hand box. Chance: the hand box's mean share of the image. Gaze models are sorted by the point measure (ties by heatmap share).}
+\label{tab:bias}
+\end{table}

@@ -1,0 +1,27 @@
+% Table S3. Models evaluated
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-models).
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{l c l l l r c c}
+\toprule
+Model & Year & Architecture & Backbone & Backbone & Params (M) & GF & GWI hand (\%) \\
+ & & & (pretraining) & training & total / trained & min L2 $\downarrow$ & point / heatmap \\
+\midrule
+Chong~\etal~\cite{chong2020detecting} & 2020 & two-pathway CNN & ResNet CNNs & trained & 61.6 / 61.6 & .077 & 25 / 13 \\
+ViTGaze~\cite{song2024vitgaze} & 2024 & ViT + attention maps & DINOv2 ViT-S & fine-tuned & 22.2 / 22.2 & .047 & 40 / 22 \\
+Sharingan~\cite{tafasca2024sharingan} & 2024 & multi-person ViT & MultiMAE ViT-B, ResNet-18 & fine-tuned & 106 / 106 & .057 & 23 / 16 \\
+Gaze-LLE~\cite{ryan2025gazelle} & 2025 & frozen encoder + decoder & DINOv2 ViT-B & frozen & 89.4 / 2.8 & .045 & 63 / 37 \\
+GazeAnywhere~\cite{cao2026anygaze} & 2026 & text-conditioned & DINOv3 ViT-L, DINO-Txt & frozen & 889 / 23 & .054$^\dagger$ & 27 / 12 \\
+PAGE ViT-S~\cite{page2026} & 2026 & scene + head branches & DINOv3 ViT-S ($\times$2) & distilled & 59.0 / 59.0 & .032 & 15 / 11 \\
+PAGE ViT-B~\cite{page2026} & 2026 & scene + head branches & DINOv3 ViT-B ($\times$2) & distilled & 187 / 187 & .029 & 6 / 5 \\
+PAGE ViT-H+~\cite{page2026} & 2026 & scene + head branches & DINOv3 ViT-H+ ($\times$2) & fine-tuned & 1,697 / 1,697 & .030 & 15 / 11 \\
+\midrule
+Qwen3-VL-8B~\cite{bai2025qwen3vl} & 2025 & VLM & -- & -- & $\approx$8,000 & -- & 42 / -- \\
+InternVL3-8B~\cite{zhu2025internvl3} & 2025 & VLM & -- & -- & $\approx$8,000 & -- & 48 / -- \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Models evaluated}, listed by release year. Parameters counted from the released checkpoints (Gaze-LLE: the 2.8M-parameter decoder plus the frozen 86.6M-parameter DINOv2 ViT-B/14; the checkpoint's other 0.26M entries are a fixed positional encoding; GazeAnywhere: the frozen DINOv3 ViT-L/16 and DINO-Txt encoders count 866.7M of the total). PAGE ViT-S and ViT-B are students distilled from the ViT-H+ teacher; all PAGE backbones are trained end to end, with separate scene and head branches. GazeFollow (GF) numbers use each model's official read-out; GWI numbers use the cell center for every model (\cref{fig:supp-readout}). $^\dagger$On the 2,436 Gaze-Co instances (\cref{tab:supp-repro}); Fig.~\ref{fig:corr} uses .062, on the 3,143 test instances with a description of the person. GWI hand: Table~\ref{tab:bias}. The checkpoints are those released for GazeFollow; GazeAnywhere is trained on its own appearance-annotated gaze data, and the PAGE students are distilled with additional unlabeled images. Inputs: image plus head box or crop (Chong, Sharingan, Gaze-LLE, ViTGaze, PAGE), or image plus text prompt (GazeAnywhere); Sec.~\ref{sec:supp-models} gives resolutions and preprocessing.}
+\label{tab:supp-models}
+\end{table*}

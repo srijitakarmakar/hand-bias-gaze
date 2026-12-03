@@ -1,0 +1,28 @@
+% Table S4. Reproducing published GazeFollow results
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-repro).
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{l ccc ccc}
+\toprule
+& \multicolumn{3}{c}{Ours} & \multicolumn{3}{c}{Published} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Model & AUC $\uparrow$ & avg L2 $\downarrow$ & min L2 $\downarrow$ & AUC $\uparrow$ & avg L2 $\downarrow$ & min L2 $\downarrow$ \\
+\midrule
+Chong~\cite{chong2020detecting}       & .923 & .138 & .077 & .921 & .137 & .077 \\
+ViTGaze~\cite{song2024vitgaze}        & .949 & .105 & .047 & .949 & .105 & .047 \\
+Sharingan~\cite{tafasca2024sharingan} & .946 & .113 & .057 & .944 & .113 & .057 \\
+Gaze-LLE~\cite{ryan2025gazelle}       & .956 & .104 & .045 & .956 & .104 & .045 \\
+PAGE ViT-S~\cite{page2026}            & .964 & .085 & .032 & -- & .086 & .033 \\
+PAGE ViT-B~\cite{page2026}            & .966 & .081 & .029 & -- & .081 & .030 \\
+PAGE ViT-H+~\cite{page2026}           & .965 & .082 & .030 & -- & .080 & .029 \\
+GazeAnywhere$^\dagger$~\cite{cao2026anygaze} & .958 & .102 & .054 & .952 & .113 & .062 \\
+\midrule
+Human~\cite{recasens2015where}        & & & & .924 & .096 & .040 \\
+\bottomrule
+\end{tabular}}
+\caption{\textbf{Reproducing published GazeFollow results} with our pipeline (test set, 4,782 annotated persons; L2 in normalized image coordinates, each model's official read-out). $^\dagger$GazeAnywhere on the 2,436 Gaze-Co instances with official appearance prompts, against its published appearance-only result on the same set. PAGE ViT-H+ is 0.001 above its published minimum L2 with the same code that matches ViT-S and ViT-B to within 0.001; we use the released checkpoint. Models in the order of \cref{tab:supp-models}, with GazeAnywhere last because it is scored on a different subset.}
+\label{tab:supp-repro}
+\end{table}

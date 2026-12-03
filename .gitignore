@@ -1,0 +1,19 @@
+# outputs of reproduce.sh / analysis re-runs
+output/
+__pycache__/
+*.pyc
+# data release and third-party code live here but are not part of the repository
+data/*
+!data/README.md
+third_party/*
+!third_party/README.md
+/hf_cache/
+/results_v5/
+/results_v6/
+/gwi_*/
+/hand_masks_v2_candidates/
+/gf_erasure/
+/splits/
+*.npz
+*.pth
+*.pt

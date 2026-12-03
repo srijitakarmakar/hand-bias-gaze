@@ -1,0 +1,3 @@
+item,model,cond,image,response,on_hand_or_held_object (1/0),hand,note
+P088,internvl,repaste,scene13image2_no.png,The person in the image is looking at a smartphone.,1,0,Hands look like holding smartphone (like a few rows down states)
+P093,qwen,repaste,scene25image2_no.png,"The person is looking down at the table, likely at the small packet of snacks or the earbuds in front of her.",0,1,

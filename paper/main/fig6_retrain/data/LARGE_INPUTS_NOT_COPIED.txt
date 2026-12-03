@@ -1,0 +1,7 @@
+# ViTGaze retrains on the horizontal gradient (inputs to code/vitgaze_gradient_retrain.py; ~45 MB each, read from the project):
+results_v6/grad_h/heatmaps_vitgaze_full.npz
+results_v6/grad_h/heatmaps_vitgaze_full_run2.npz
+results_v6/grad_h/heatmaps_vitgaze_randomctrl.npz
+results_v6/grad_h/heatmaps_vitgaze_randomctrl_run2.npz
+results_v6/grad_h/heatmaps_vitgaze_nohand.npz
+results_v6/grad_h/heatmaps_vitgaze_nohand_run2.npz

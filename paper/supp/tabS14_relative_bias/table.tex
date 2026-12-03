@@ -1,0 +1,32 @@
+% Table S14. Absolute versus relative hand bias
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-relbias).
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{l cc ccc cc}
+\toprule
+& \multicolumn{2}{c}{Absolute} & \multicolumn{3}{c}{Relative, originals} & & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Model & point (\%) & heatmap (\%) & mean $b$ & $b{>}0$ (\%) & on target (\%) & $b$: re-pasted $\to$ erased & $q$ \\
+\midrule
+Gaze-LLE                 & 63 & 37 & $+0.20$ & 63 & 13 & $+0.19$ $\to$ $-0.14$ & .006 \\
+ViTGaze                  & 40 & 22 & $-0.07$ & 42 & 21 & $-0.09$ $\to$ $-0.36$ & .050 \\
+GazeAnywhere             & 27 & 12 & $-0.27$ & 27 & 31 & $-0.34$ $\to$ $-0.39$ & 1.00 \\
+Chong                    & 25 & 13 & $-0.17$ & 35 & 21 & $-0.18$ $\to$ $-0.34$ & .03 \\
+Sharingan                & 23 & 16 & $-0.26$ & 29 & 37 & $-0.26$ $\to$ $-0.49$ & .006 \\
+PAGE ViT-S               & 15 & 11 & $-0.40$ & 15 & 27 & $-0.40$ $\to$ $-0.48$ & .29 \\
+PAGE ViT-H+              & 15 & 11 & $-0.40$ & 19 & 38 & $-0.36$ $\to$ $-0.43$ & .78 \\
+PAGE ViT-B               & 6  & 5 & $-0.54$ & 8  & 42 & $-0.56$ $\to$ $-0.56$ & .59 \\
+\midrule
+Gaze-LLE full, run 1     & 63 & 38 & $+0.29$ & 69 & 8 & $+0.24$ $\to$ $-0.09$ & .001 \\
+Gaze-LLE full, run 2     & 60 & 37 & $+0.20$ & 60 & 12 & $+0.25$ $\to$ $-0.12$ & $<$.001 \\
+Gaze-LLE random, run 1   & 65 & 39 & $+0.26$ & 63 & 10 & $+0.21$ $\to$ $-0.21$ & $<$.001 \\
+Gaze-LLE random, run 2   & 60 & 33 & $+0.23$ & 62 & 8 & $+0.18$ $\to$ $-0.19$ & .001 \\
+Gaze-LLE no-hand, run 1  & 38 & 19 & $-0.11$ & 42 & 21 & $-0.14$ $\to$ $-0.22$ & .63 \\
+Gaze-LLE no-hand, run 2  & 38 & 21 & $-0.05$ & 40 & 15 & $-0.06$ $\to$ $-0.14$ & .81 \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Absolute versus relative hand bias} on the 52 GWI photographs. \emph{Absolute} (Table~\ref{tab:bias}): \emph{point}, percentage of predicted points inside the hand box; \emph{heatmap}, mean share of the heatmap inside the hand box. \emph{Relative} $b = (d_\mathrm{t} - d_\mathrm{h})/(d_\mathrm{t} + d_\mathrm{h})$, distances from the predicted point to the centers of the target and hand boxes; $-1$: on the target, $+1$: on the hand. $q$: re-pasted vs.\ erased, Wilcoxon signed-rank, Benjamini--Hochberg across the eight released models; for the retrained models, uncorrected $p$. Models in the order of Table~\ref{tab:bias}.}
+\label{tab:supp-relbias}
+\end{table*}

@@ -1,0 +1,295 @@
+[Fri Nov 13 04:15:48 PM PST 2026] nohand seed 1 stage 1 (434), L=110886, max_iter=32341
+[11/13 16:15:51 detectron2]: Rank of current process: 0. World size: 2
+[11/13 16:15:52 detectron2]: Environment info:
+-------------------------------  --------------------------------------------------------------------------------------
+sys.platform                     linux
+Python                           3.9.18 (main, Sep 11 2023, 13:41:44) [GCC 11.2.0]
+numpy                            1.26.2
+detectron2                       0.6 @vitgaze_retrain/env_src/detectron2/detectron2
+Compiler                         GCC 11.4
+CUDA compiler                    CUDA 12.4
+detectron2 arch flags            8.9
+DETECTRON2_ENV_MODULE            <not set>
+PyTorch                          2.2.0+cu121 @<venvs>/vitgaze_train/lib/python3.9/site-packages/torch
+PyTorch debug build              False
+torch._C._GLIBCXX_USE_CXX11_ABI  False
+GPU available                    Yes
+GPU 0,1                          NVIDIA GeForce RTX 4090 (arch=8.9)
+Driver version                   550.144.03
+CUDA_HOME                        /usr/local/cuda
+Pillow                           10.3.0
+torchvision                      0.17.0+cu121 @<venvs>/vitgaze_train/lib/python3.9/site-packages/torchvision
+torchvision arch flags           5.0, 6.0, 7.0, 7.5, 8.0, 8.6, 9.0
+fvcore                           0.1.5.post20221221
+iopath                           0.1.9
+cv2                              4.8.1
+-------------------------------  --------------------------------------------------------------------------------------
+PyTorch built with:
+  - GCC 9.3
+  - C++ Version: 201703
+  - Intel(R) oneAPI Math Kernel Library Version 2022.2-Product Build 20220804 for Intel(R) 64 architecture applications
+  - Intel(R) MKL-DNN v3.3.2 (Git Hash 2dc95a2ad0841e29db8b22fbccaf3e5da7992b01)
+  - OpenMP 201511 (a.k.a. OpenMP 4.5)
+  - LAPACK is enabled (usually provided by MKL)
+  - NNPACK is enabled
+  - CPU capability usage: AVX512
+  - CUDA Runtime 12.1
+  - NVCC architecture flags: -gencode;arch=compute_50,code=sm_50;-gencode;arch=compute_60,code=sm_60;-gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_90,code=sm_90
+  - CuDNN 8.9.2
+  - Magma 2.6.1
+  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, CUDA_VERSION=12.1, CUDNN_VERSION=8.9.2, CXX_COMPILER=/opt/rh/devtoolset-9/root/usr/bin/c++, CXX_FLAGS= -D_GLIBCXX_USE_CXX11_ABI=0 -fabi-version=11 -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOROCTRACER -DUSE_FBGEMM -DUSE_QNNPACK -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-type-limits -Wno-array-bounds -Wno-unknown-pragmas -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=pedantic -Wno-error=old-style-cast -Wno-missing-braces -fdiagnostics-color=always -faligned-new -Wno-unused-but-set-variable -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, PERF_WITH_AVX512=1, TORCH_VERSION=2.2.0, USE_CUDA=ON, USE_CUDNN=ON, USE_EXCEPTION_PTR=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=1, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, 
+
+[11/13 16:15:52 detectron2]: Command line arguments: Namespace(config_file='vitgaze_retrain/configs/gazefollow.py', resume=False, eval_only=False, num_gpus=2, num_machines=1, machine_rank=0, dist_url='tcp://127.0.0.1:50160', opts=['train.output_dir=vitgaze_retrain/output_seed1/nohand/gazefollow', 'train.seed=1', 'train.max_iter=32341', 'train.log_period=23', 'train.checkpointer.period=2310'])
+[11/13 16:15:52 detectron2]: Contents of args.config_file=vitgaze_retrain/configs/gazefollow.py:
+[38;5;204mfrom[39m[38;5;255m [39m[38;5;255m.[39m[38;5;255mcommon[39m[38;5;255m.[39m[38;5;255mdataloader[39m[38;5;255m [39m[38;5;204mimport[39m[38;5;255m [39m[38;5;255mdataloader[39m
+[38;5;204mfrom[39m[38;5;255m [39m[38;5;255m.[39m[38;5;255mcommon[39m[38;5;255m.[39m[38;5;255mmodel[39m[38;5;255m [39m[38;5;204mimport[39m[38;5;255m [39m[38;5;255mmodel[39m
+[38;5;204mfrom[39m[38;5;255m [39m[38;5;255m.[39m[38;5;255mcommon[39m[38;5;255m.[39m[38;5;255moptimizer[39m[38;5;255m [39m[38;5;204mimport[39m[38;5;255m [39m[38;5;255moptimizer[39m
+[38;5;204mfrom[39m[38;5;255m [39m[38;5;255m.[39m[38;5;255mcommon[39m[38;5;255m.[39m[38;5;255mscheduler[39m[38;5;255m [39m[38;5;204mimport[39m[38;5;255m [39m[38;5;255mlr_multiplier[39m
+[38;5;204mfrom[39m[38;5;255m [39m[38;5;255m.[39m[38;5;255mcommon[39m[38;5;255m.[39m[38;5;255mtrain[39m[38;5;255m [39m[38;5;204mimport[39m[38;5;255m [39m[38;5;255mtrain[39m
+[38;5;204mfrom[39m[38;5;255m [39m[38;5;255mos[39m[38;5;255m.[39m[38;5;255mpath[39m[38;5;255m [39m[38;5;204mimport[39m[38;5;255m [39m[38;5;255mjoin[39m[38;5;255m,[39m[38;5;255m [39m[38;5;255mbasename[39m
+[38;5;204mfrom[39m[38;5;255m [39m[38;5;255mtorch[39m[38;5;255m.[39m[38;5;255mcuda[39m[38;5;255m [39m[38;5;204mimport[39m[38;5;255m [39m[38;5;255mdevice_count[39m
+
+
+[38;5;255mnum_gpu[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mdevice_count[39m[38;5;255m([39m[38;5;255m)[39m
+[38;5;255mins_per_iter[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m48[39m
+[38;5;255mlen_dataset[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m126000[39m
+[38;5;255mnum_epoch[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m14[39m
+[38;5;245m# dataloader[39m
+[38;5;255mdataloader[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mgazefollow[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mbatch_size[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mins_per_iter[39m[38;5;255m [39m[38;5;204m/[39m[38;5;204m/[39m[38;5;255m [39m[38;5;255mnum_gpu[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mnum_workers[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mval[39m[38;5;204m.[39m[38;5;255mnum_workers[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m14[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mdistributed[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mnum_gpu[39m[38;5;255m [39m[38;5;204m>[39m[38;5;255m [39m[38;5;141m1[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mrand_rotate[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m0.5[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mrand_lsj[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m0.5[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255minput_size[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mval[39m[38;5;204m.[39m[38;5;255minput_size[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m434[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mmask_scene[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;81mTrue[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mmask_prob[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m0.5[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mmask_size[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255minput_size[39m[38;5;255m [39m[38;5;204m/[39m[38;5;204m/[39m[38;5;255m [39m[38;5;141m14[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mmax_scene_patches_ratio[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m0.5[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mval[39m[38;5;204m.[39m[38;5;255mbatch_size[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m64[39m
+[38;5;255mdataloader[39m[38;5;204m.[39m[38;5;255mval[39m[38;5;204m.[39m[38;5;255mdistributed[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;81mFalse[39m
+[38;5;245m# train[39m
+[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255minit_checkpoint[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;186m"[39m[38;5;186mpretrained/dinov2_small.pth[39m[38;5;186m"[39m
+[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255moutput_dir[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mjoin[39m[38;5;255m([39m[38;5;186m"[39m[38;5;186m./output[39m[38;5;186m"[39m[38;5;255m,[39m[38;5;255m [39m[38;5;255mbasename[39m[38;5;255m([39m[38;5;255m__file__[39m[38;5;255m)[39m[38;5;204m.[39m[38;5;255msplit[39m[38;5;255m([39m[38;5;186m"[39m[38;5;186m.[39m[38;5;186m"[39m[38;5;255m)[39m[38;5;255m[[39m[38;5;141m0[39m[38;5;255m][39m[38;5;255m)[39m
+[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mmax_iter[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mlen_dataset[39m[38;5;255m [39m[38;5;204m*[39m[38;5;255m [39m[38;5;255mnum_epoch[39m[38;5;255m [39m[38;5;204m/[39m[38;5;204m/[39m[38;5;255m [39m[38;5;255mins_per_iter[39m
+[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mlog_period[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mlen_dataset[39m[38;5;255m [39m[38;5;204m/[39m[38;5;204m/[39m[38;5;255m [39m[38;5;255m([39m[38;5;255mins_per_iter[39m[38;5;255m [39m[38;5;204m*[39m[38;5;255m [39m[38;5;141m100[39m[38;5;255m)[39m
+[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mcheckpointer[39m[38;5;204m.[39m[38;5;255mmax_to_keep[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m10[39m
+[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mcheckpointer[39m[38;5;204m.[39m[38;5;255mperiod[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mlen_dataset[39m[38;5;255m [39m[38;5;204m/[39m[38;5;204m/[39m[38;5;255m [39m[38;5;255mins_per_iter[39m
+[38;5;255mtrain[39m[38;5;204m.[39m[38;5;255mseed[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m0[39m
+[38;5;245m# optimizer[39m
+[38;5;255moptimizer[39m[38;5;204m.[39m[38;5;255mlr[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m1e-4[39m
+[38;5;255moptimizer[39m[38;5;204m.[39m[38;5;255mbetas[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255m([39m[38;5;141m0.9[39m[38;5;255m,[39m[38;5;255m [39m[38;5;141m0.99[39m[38;5;255m)[39m
+[38;5;255mlr_multiplier[39m[38;5;204m.[39m[38;5;255mscheduler[39m[38;5;204m.[39m[38;5;255mtyp[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;186m"[39m[38;5;186mcosine[39m[38;5;186m"[39m
+[38;5;255mlr_multiplier[39m[38;5;204m.[39m[38;5;255mscheduler[39m[38;5;204m.[39m[38;5;255mstart_value[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m1[39m
+[38;5;255mlr_multiplier[39m[38;5;204m.[39m[38;5;255mscheduler[39m[38;5;204m.[39m[38;5;255mend_value[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m0.1[39m
+[38;5;255mlr_multiplier[39m[38;5;204m.[39m[38;5;255mwarmup_length[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m1e-2[39m
+[38;5;245m# model[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255muse_aux_loss[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mpam[39m[38;5;204m.[39m[38;5;255muse_aux_loss[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mcriterion[39m[38;5;204m.[39m[38;5;255muse_aux_loss[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;81mTrue[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mpam[39m[38;5;204m.[39m[38;5;255mname[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;186m"[39m[38;5;186mPatchPAM[39m[38;5;186m"[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mpam[39m[38;5;204m.[39m[38;5;255membed_dim[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m8[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mpam[39m[38;5;204m.[39m[38;5;255mpatch_size[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m14[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mbackbone[39m[38;5;204m.[39m[38;5;255mname[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;186m"[39m[38;5;186mdinov2_small[39m[38;5;186m"[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mbackbone[39m[38;5;204m.[39m[38;5;255mreturn_softmax_attn[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;81mTrue[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mbackbone[39m[38;5;204m.[39m[38;5;255mout_attn[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255m[[39m[38;5;141m2[39m[38;5;255m,[39m[38;5;255m [39m[38;5;141m5[39m[38;5;255m,[39m[38;5;255m [39m[38;5;141m8[39m[38;5;255m,[39m[38;5;255m [39m[38;5;141m11[39m[38;5;255m][39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mbackbone[39m[38;5;204m.[39m[38;5;255muse_cls_token[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;81mTrue[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mbackbone[39m[38;5;204m.[39m[38;5;255muse_mask_token[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;81mTrue[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mregressor[39m[38;5;204m.[39m[38;5;255mname[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;186m"[39m[38;5;186mUpSampleConv[39m[38;5;186m"[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mregressor[39m[38;5;204m.[39m[38;5;255min_channel[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m24[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mregressor[39m[38;5;204m.[39m[38;5;255muse_conv[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;81mFalse[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mregressor[39m[38;5;204m.[39m[38;5;255mdim[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m24[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mregressor[39m[38;5;204m.[39m[38;5;255mdeconv_cfgs[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;255m[[39m
+[38;5;255m    [39m[38;5;148mdict[39m[38;5;255m([39m
+[38;5;255m        [39m[38;5;255min_channels[39m[38;5;204m=[39m[38;5;141m24[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mout_channels[39m[38;5;204m=[39m[38;5;141m16[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mkernel_size[39m[38;5;204m=[39m[38;5;141m3[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mstride[39m[38;5;204m=[39m[38;5;141m1[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mpadding[39m[38;5;204m=[39m[38;5;141m1[39m[38;5;255m,[39m
+[38;5;255m    [39m[38;5;255m)[39m[38;5;255m,[39m
+[38;5;255m    [39m[38;5;148mdict[39m[38;5;255m([39m
+[38;5;255m        [39m[38;5;255min_channels[39m[38;5;204m=[39m[38;5;141m16[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mout_channels[39m[38;5;204m=[39m[38;5;141m8[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mkernel_size[39m[38;5;204m=[39m[38;5;141m3[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mstride[39m[38;5;204m=[39m[38;5;141m1[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mpadding[39m[38;5;204m=[39m[38;5;141m1[39m[38;5;255m,[39m
+[38;5;255m    [39m[38;5;255m)[39m[38;5;255m,[39m
+[38;5;255m    [39m[38;5;148mdict[39m[38;5;255m([39m
+[38;5;255m        [39m[38;5;255min_channels[39m[38;5;204m=[39m[38;5;141m8[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mout_channels[39m[38;5;204m=[39m[38;5;141m1[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mkernel_size[39m[38;5;204m=[39m[38;5;141m3[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mstride[39m[38;5;204m=[39m[38;5;141m1[39m[38;5;255m,[39m
+[38;5;255m        [39m[38;5;255mpadding[39m[38;5;204m=[39m[38;5;141m1[39m[38;5;255m,[39m
+[38;5;255m    [39m[38;5;255m)[39m[38;5;255m,[39m
+[38;5;255m][39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mregressor[39m[38;5;204m.[39m[38;5;255mfeat_type[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;186m"[39m[38;5;186mattn[39m[38;5;186m"[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mclassifier[39m[38;5;204m.[39m[38;5;255mname[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;186m"[39m[38;5;186mSimpleMlp[39m[38;5;186m"[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mclassifier[39m[38;5;204m.[39m[38;5;255min_channel[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m384[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mcriterion[39m[38;5;204m.[39m[38;5;255maux_weight[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m100[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mcriterion[39m[38;5;204m.[39m[38;5;255maux_head_thres[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;141m0.05[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mcriterion[39m[38;5;204m.[39m[38;5;255muse_focal_loss[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;81mTrue[39m
+[38;5;255mmodel[39m[38;5;204m.[39m[38;5;255mdevice[39m[38;5;255m [39m[38;5;204m=[39m[38;5;255m [39m[38;5;186m"[39m[38;5;186mcuda[39m[38;5;186m"[39m
+
+WARNING [11/13 16:15:52 d2.config.lazy]: The config contains objects that cannot serialize to a valid yaml. vitgaze_retrain/output_seed1/nohand/gazefollow/config.yaml is human-readable but cannot be loaded.
+WARNING [11/13 16:15:52 d2.config.lazy]: Config is saved using cloudpickle at vitgaze_retrain/output_seed1/nohand/gazefollow/config.yaml.pkl.
+[11/13 16:15:52 detectron2]: Full config saved to vitgaze_retrain/output_seed1/nohand/gazefollow/config.yaml
+[11/13 16:15:52 detectron2]: Model:
+GazeAttentionMapper(
+  (backbone): ViT(
+    (patch_embed): PatchEmbed(
+      (proj): Conv2d(3, 384, kernel_size=(14, 14), stride=(14, 14))
+    )
+    (extra_pos_embed): Identity()
+    (blocks): ModuleList(
+      (0-11): 12 x Block(
+        (norm1): LayerNorm((384,), eps=1e-06, elementwise_affine=True)
+        (attn): Attention(
+          (qkv): Linear(in_features=384, out_features=1152, bias=True)
+          (proj): Linear(in_features=384, out_features=384, bias=True)
+        )
+        (ls1): LayerScale()
+        (drop_path): Identity()
+        (norm2): LayerNorm((384,), eps=1e-06, elementwise_affine=True)
+        (mlp): Mlp(
+          (fc1): Linear(in_features=384, out_features=1536, bias=True)
+          (act): GELU(approximate='none')
+          (drop1): Dropout(p=0.0, inplace=False)
+          (norm): Identity()
+          (fc2): Linear(in_features=1536, out_features=384, bias=True)
+          (drop2): Dropout(p=0.0, inplace=False)
+        )
+        (ls2): LayerScale()
+      )
+    )
+    (norm): Identity()
+  )
+  (pam): PatchPAM(
+    (patch_embed): Sequential(
+      (patch_embed): Conv2d(3, 8, kernel_size=(14, 14), stride=(14, 14))
+      (act_layer): ReLU(inplace=True)
+    )
+    (embed): Conv2d(8, 1, kernel_size=(1, 1), stride=(1, 1))
+    (aux_embed): Conv2d(8, 1, kernel_size=(1, 1), stride=(1, 1))
+  )
+  (regressor): UpSampleConv(
+    (pre_norm): Identity()
+    (conv): Identity()
+    (decoder): Sequential(
+      (upsample1): Upsample(scale_factor=2.0, mode='bilinear')
+      (conv1): Conv2d(24, 16, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      (bn1): BatchNorm2d(16, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (relu1): ReLU(inplace=True)
+      (upsample2): Upsample(scale_factor=2.0, mode='bilinear')
+      (conv2): Conv2d(16, 8, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      (bn2): BatchNorm2d(8, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (relu2): ReLU(inplace=True)
+      (upsample3): Upsample(scale_factor=2.0, mode='bilinear')
+      (conv3): Conv2d(8, 1, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+      (bn3): BatchNorm2d(1, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (relu3): ReLU(inplace=True)
+      (conv): Conv2d(1, 1, kernel_size=(1, 1), stride=(1, 1))
+    )
+  )
+  (classifier): SimpleMlp(
+    (classifier): Sequential(
+      (dropout0): Dropout(p=0, inplace=False)
+      (linear0): Linear(in_features=384, out_features=384, bias=True)
+      (relu): ReLU()
+      (dropout1): Dropout(p=0, inplace=False)
+      (linear1): Linear(in_features=384, out_features=1, bias=True)
+    )
+  )
+  (criterion): GazeMapperCriterion(
+    (heatmap_loss): MSELoss()
+    (aux_loss): BCEWithLogitsLoss()
+  )
+)
+[11/13 16:15:52 d2.checkpoint.detection_checkpoint]: [DetectionCheckpointer] Loading from pretrained/dinov2_small.pth ...
+[11/13 16:15:52 fvcore.common.checkpoint]: [Checkpointer] Loading from pretrained/dinov2_small.pth ...
+WARNING [11/13 16:15:52 fvcore.common.checkpoint]: Some model parameters or buffers are not found in the checkpoint:
+classifier.classifier.linear0.{bias, weight}
+classifier.classifier.linear1.{bias, weight}
+pam.aux_embed.{bias, weight}
+pam.embed.{bias, weight}
+pam.patch_embed.patch_embed.{bias, weight}
+regressor.decoder.bn1.{bias, running_mean, running_var, weight}
+regressor.decoder.bn2.{bias, running_mean, running_var, weight}
+regressor.decoder.bn3.{bias, running_mean, running_var, weight}
+regressor.decoder.conv.{bias, weight}
+regressor.decoder.conv1.{bias, weight}
+regressor.decoder.conv2.{bias, weight}
+regressor.decoder.conv3.{bias, weight}
+WARNING [11/13 16:15:52 fvcore.common.checkpoint]: The checkpoint state_dict contains keys that are not used by the model:
+  backbone.norm.{bias, weight}
+[11/13 16:15:52 d2.engine.train_loop]: Starting training from iteration 0
+[11/13 16:16:20 d2.utils.events]:  eta: 3:19:37  iter: 22  total_loss: 8389  regression loss: 8301  classification loss: 18.76  aux head loss: 63.6    time: 0.3852  last_time: 0.3709  data_time: 0.0001  last_data_time: 0.0001   lr: 6.8942e-06  max_mem: 16359M
+[11/13 16:16:29 d2.utils.events]:  eta: 3:19:16  iter: 45  total_loss: 8055  regression loss: 7979  classification loss: 9.899  aux head loss: 64.35    time: 0.3772  last_time: 0.3712  data_time: 0.0001  last_data_time: 0.0001   lr: 1.3997e-05  max_mem: 16359M
+[11/13 16:16:37 d2.utils.events]:  eta: 3:19:10  iter: 68  total_loss: 6843  regression loss: 6773  classification loss: 8.511  aux head loss: 56.26    time: 0.3748  last_time: 0.3722  data_time: 0.0001  last_data_time: 0.0001   lr: 2.11e-05  max_mem: 16359M
+[11/13 16:16:46 d2.utils.events]:  eta: 3:19:01  iter: 91  total_loss: 5798  regression loss: 5745  classification loss: 8.853  aux head loss: 42.13    time: 0.3737  last_time: 0.3695  data_time: 0.0001  last_data_time: 0.0001   lr: 2.8203e-05  max_mem: 16359M
+[11/13 16:16:54 d2.utils.events]:  eta: 3:18:53  iter: 114  total_loss: 5387  regression loss: 5343  classification loss: 7.722  aux head loss: 32.75    time: 0.3731  last_time: 0.3694  data_time: 0.0001  last_data_time: 0.0001   lr: 3.5306e-05  max_mem: 16359M
+[11/13 16:17:03 d2.utils.events]:  eta: 3:18:45  iter: 137  total_loss: 5191  regression loss: 5158  classification loss: 8.31  aux head loss: 24.96    time: 0.3727  last_time: 0.3696  data_time: 0.0001  last_data_time: 0.0001   lr: 4.2409e-05  max_mem: 16359M
+[11/13 16:17:12 d2.utils.events]:  eta: 3:18:36  iter: 160  total_loss: 5049  regression loss: 5019  classification loss: 8.129  aux head loss: 20.03    time: 0.3723  last_time: 0.3669  data_time: 0.0001  last_data_time: 0.0001   lr: 4.9512e-05  max_mem: 16359M
+[11/13 16:17:20 d2.utils.events]:  eta: 3:18:30  iter: 183  total_loss: 4956  regression loss: 4930  classification loss: 8.426  aux head loss: 16.65    time: 0.3721  last_time: 0.3710  data_time: 0.0001  last_data_time: 0.0001   lr: 5.6615e-05  max_mem: 16359M
+[11/13 16:17:29 d2.utils.events]:  eta: 3:18:23  iter: 206  total_loss: 4862  regression loss: 4839  classification loss: 7.799  aux head loss: 15.21    time: 0.3720  last_time: 0.3710  data_time: 0.0001  last_data_time: 0.0002   lr: 6.3718e-05  max_mem: 16359M
+[11/13 16:17:37 d2.utils.events]:  eta: 3:18:18  iter: 229  total_loss: 4795  regression loss: 4773  classification loss: 9.278  aux head loss: 12.91    time: 0.3719  last_time: 0.3711  data_time: 0.0001  last_data_time: 0.0002   lr: 7.0821e-05  max_mem: 16359M
+[11/13 16:17:46 d2.utils.events]:  eta: 3:18:12  iter: 252  total_loss: 4719  regression loss: 4700  classification loss: 7.701  aux head loss: 12.27    time: 0.3719  last_time: 0.3705  data_time: 0.0001  last_data_time: 0.0001   lr: 7.7924e-05  max_mem: 16359M
+[11/13 16:17:54 d2.utils.events]:  eta: 3:18:04  iter: 275  total_loss: 4680  regression loss: 4659  classification loss: 8.938  aux head loss: 11.32    time: 0.3718  last_time: 0.3698  data_time: 0.0001  last_data_time: 0.0001   lr: 8.5027e-05  max_mem: 16359M
+[11/13 16:18:03 d2.utils.events]:  eta: 3:17:57  iter: 298  total_loss: 4653  regression loss: 4631  classification loss: 7.045  aux head loss: 11.76    time: 0.3717  last_time: 0.3714  data_time: 0.0001  last_data_time: 0.0002   lr: 9.213e-05  max_mem: 16359M
+[11/13 16:18:12 d2.utils.events]:  eta: 3:17:50  iter: 321  total_loss: 4574  regression loss: 4556  classification loss: 9.074  aux head loss: 9.548    time: 0.3717  last_time: 0.3720  data_time: 0.0001  last_data_time: 0.0001   lr: 9.9234e-05  max_mem: 16359M
+ERROR [11/13 16:18:19 d2.engine.train_loop]: Exception in writing metrics: 
+Traceback (most recent call last):
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 367, in _write_metrics
+    SimpleTrainer.write_metrics(loss_dict, data_time, iter, prefix)
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 409, in write_metrics
+    raise FloatingPointError(
+FloatingPointError: Loss became infinite or NaN at iteration=341!
+loss_dict = {'regression loss': nan, 'classification loss': nan, 'aux head loss': 11.6246018409729}
+ERROR [11/13 16:18:19 d2.engine.train_loop]: Exception during training:
+Traceback (most recent call last):
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 152, in train
+    self.run_step()
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 329, in run_step
+    self._write_metrics(loss_dict, data_time)
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 367, in _write_metrics
+    SimpleTrainer.write_metrics(loss_dict, data_time, iter, prefix)
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 409, in write_metrics
+    raise FloatingPointError(
+FloatingPointError: Loss became infinite or NaN at iteration=341!
+loss_dict = {'regression loss': nan, 'classification loss': nan, 'aux head loss': 11.6246018409729}
+[11/13 16:18:19 d2.engine.hooks]: Overall training speed: 339 iterations in 0:02:06 (0.3728 s / it)
+[11/13 16:18:19 d2.engine.hooks]: Total training time: 0:02:06 (0:00:00 on hooks)
+[11/13 16:18:19 d2.utils.events]:  eta: 3:17:43  iter: 341  total_loss: 4519  regression loss: 4498  classification loss: 8.407  aux head loss: 9.458    time: 0.3717  last_time: 0.3709  data_time: 0.0001  last_data_time: 0.0001   lr: 9.9975e-05  max_mem: 16359M
+Traceback (most recent call last):
+  File "vitgaze_retrain/ViTGaze/tools/train.py", line 97, in <module>
+    launch(
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/launch.py", line 69, in launch
+    mp.start_processes(
+  File "<venvs>/vitgaze_train/lib/python3.9/site-packages/torch/multiprocessing/spawn.py", line 197, in start_processes
+    while not context.join():
+  File "<venvs>/vitgaze_train/lib/python3.9/site-packages/torch/multiprocessing/spawn.py", line 158, in join
+    raise ProcessRaisedException(msg, error_index, failed_process.pid)
+torch.multiprocessing.spawn.ProcessRaisedException: 
+
+-- Process 0 terminated with the following error:
+Traceback (most recent call last):
+  File "<venvs>/vitgaze_train/lib/python3.9/site-packages/torch/multiprocessing/spawn.py", line 68, in _wrap
+    fn(i, *args)
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/launch.py", line 123, in _distributed_worker
+    main_func(*args)
+  File "vitgaze_retrain/ViTGaze/tools/train.py", line 92, in main
+    do_train(args, cfg)
+  File "vitgaze_retrain/ViTGaze/tools/train.py", line 85, in do_train
+    trainer.train(start_iter, cfg.train.max_iter)
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 152, in train
+    self.run_step()
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 329, in run_step
+    self._write_metrics(loss_dict, data_time)
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 367, in _write_metrics
+    SimpleTrainer.write_metrics(loss_dict, data_time, iter, prefix)
+  File "vitgaze_retrain/env_src/detectron2/detectron2/engine/train_loop.py", line 409, in write_metrics
+    raise FloatingPointError(
+FloatingPointError: Loss became infinite or NaN at iteration=341!
+loss_dict = {'regression loss': nan, 'classification loss': nan, 'aux head loss': 11.6246018409729}
+
+[Fri Nov 13 04:18:22 PM PST 2026] nohand STAGE1_FAILED
+[Fri Nov 13 04:18:22 PM PST 2026] ALL SETS FINISHED
+<venvs>/vitgaze_train/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 50 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

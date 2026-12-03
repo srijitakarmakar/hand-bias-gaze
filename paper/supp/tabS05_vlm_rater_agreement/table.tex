@@ -1,0 +1,20 @@
+% Table S5. Agreement between the author's blind ratings and an LLM's ratings
+% Extracted from the paper's LaTeX source, sec/X_suppl.tex (label tab:supp-kappa).
+\begin{table}[h]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l ccc}
+\toprule
+Condition & Qwen3-VL & InternVL3 & Both \\
+\midrule
+Original   & 0.96 & 0.96 & 0.96 (98.1\%) \\
+Re-pasted  & 0.96 & 0.96 & 0.96 (98.1\%) \\
+Erased     & 0.95 & 1.00 & 0.97 (99.0\%) \\
+\midrule
+All (312)  & 0.96 & 0.97 & 0.97 (98.4\%) \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Agreement between the author's blind ratings and an LLM's ratings} of the VLM answers (Cohen's $\kappa$; raw agreement in parentheses). 52 answers per model and condition.}
+\label{tab:supp-kappa}
+\end{table}

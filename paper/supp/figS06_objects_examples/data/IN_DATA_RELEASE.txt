@@ -1,0 +1,45 @@
+# Files this item reads that are not in the code repository (images, heatmap archives, files > 20 MB,
+# copies of the GazeFollow annotation files; rebuild those with pipeline/5_training_data_intervention/splits/make_splits.py).
+# They are in the data release; paths are relative to this item folder.
+data/gwi_apple_ctrl/g_dx+0500/scene7image2_no.png	0.7 MB
+data/gwi_apple_scrambled/g_dx+0500/scene7image2_no.png	0.7 MB
+data/gwi_gradient_h/dx+0500/scene7image2_no.png	0.7 MB
+data/gwi_mug_ctrl/g_dx+0500/scene7image2_no.png	0.7 MB
+data/gwi_noise_square/g_dx+0500/scene7image2_no.png	0.7 MB
+data/gwi_phone_ctrl/g_dx+0500/scene7image2_no.png	0.7 MB
+data/gwi_plant_ctrl/g_dx+0500/scene7image2_no.png	0.7 MB
+data/results_v5/apple/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v5/apple/heatmaps_page_vitb.npz	0.0 MB
+data/results_v5/apple_scrambled/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v5/apple_scrambled/heatmaps_page_vitb.npz	0.0 MB
+data/results_v5/grad_h/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v5/grad_h/heatmaps_page_vitb.npz	0.0 MB
+data/results_v6/apple/heatmaps_chong.npz	0.0 MB
+data/results_v6/apple/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/apple/heatmaps_vitgaze.npz	0.1 MB
+data/results_v6/apple_scrambled/heatmaps_chong.npz	0.0 MB
+data/results_v6/apple_scrambled/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/apple_scrambled/heatmaps_vitgaze.npz	0.1 MB
+data/results_v6/grad_h/heatmaps_chong.npz	0.0 MB
+data/results_v6/grad_h/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/grad_h/heatmaps_vitgaze.npz	0.2 MB
+data/results_v6/mug/heatmaps_chong.npz	0.0 MB
+data/results_v6/mug/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v6/mug/heatmaps_page_vitb.npz	0.0 MB
+data/results_v6/mug/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/mug/heatmaps_vitgaze.npz	0.1 MB
+data/results_v6/noise_square/heatmaps_chong.npz	0.0 MB
+data/results_v6/noise_square/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v6/noise_square/heatmaps_page_vitb.npz	0.0 MB
+data/results_v6/noise_square/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/noise_square/heatmaps_vitgaze.npz	0.1 MB
+data/results_v6/phone/heatmaps_chong.npz	0.0 MB
+data/results_v6/phone/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v6/phone/heatmaps_page_vitb.npz	0.0 MB
+data/results_v6/phone/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/phone/heatmaps_vitgaze.npz	0.1 MB
+data/results_v6/plant/heatmaps_chong.npz	0.0 MB
+data/results_v6/plant/heatmaps_gazelle_baseline.npz	0.0 MB
+data/results_v6/plant/heatmaps_page_vitb.npz	0.0 MB
+data/results_v6/plant/heatmaps_sharingan.npz	0.0 MB
+data/results_v6/plant/heatmaps_vitgaze.npz	0.1 MB

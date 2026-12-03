@@ -1,0 +1,29 @@
+% Table 2. Erasing the hand, against two controls
+% Extracted from the paper's LaTeX source, sec/4_results.tex (label tab:erasure).
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{l cccc c cc c}
+\toprule
+& \multicolumn{5}{c}{Point on the hand (\%)} & \multicolumn{3}{c}{Heatmap share (\%)} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-9}
+Model & Orig. & Rep. & Erased & Bg. & $q$ & Rep. & Erased & $q$ \\
+\midrule
+Gaze-LLE      & 63 & 62 & \textbf{31} & 63 & $<$.001 & 36 & \textbf{21} & $<$.001 \\
+ViTGaze       & 40 & 38 & \textbf{13} & 40 & $<$.001 & 21 & \textbf{10} & $<$.001 \\
+GazeAnywhere  & 27 & 21 & 17 & 26 & .81 & 12 & \textbf{9} & .01 \\
+Chong         & 25 & 21 & \textbf{8} & 25 & .03 & 12 & \textbf{5} & $<$.001 \\
+Sharingan     & 23 & 23 & \textbf{6} & 23 & .008 & 16 & \textbf{5} & $<$.001 \\
+PAGE ViT-S    & 15 & 15 & 8 & 15 & .16 & 11 & \textbf{6} & $<$.001 \\
+PAGE ViT-H+   & 15 & 17 & 8 & 17 & .09 & 10 & \textbf{6} & $<$.001 \\
+PAGE ViT-B    & 6 & 4 & 4 & 6 & 1.00 & 5 & \textbf{4} & .003 \\
+\midrule
+Qwen3-VL      & 42 & 44 & \textbf{23} & -- & .002 & -- & -- & -- \\
+InternVL3     & 48 & 44 & \textbf{15} & -- & $<$.001 & -- & -- & -- \\
+\bottomrule
+\end{tabular}}
+\caption{\textbf{Erasing the hand, against two controls.} \emph{Orig.}: original photographs. \emph{Rep.}: re-pasted control (hand erased and pasted back; same inpainting artifacts, hand kept). \emph{Erased}: hand removed by inpainting. \emph{Bg.}: the same inpainting applied at three background locations away from the hand (mean). $q$: re-pasted vs.\ erased over the 52 paired photographs; point: two-sided exact McNemar test, Benjamini--Hochberg~\cite{benjamini1995fdr} corrected across the ten models; heatmap: two-sided Wilcoxon signed-rank test, corrected across the eight gaze models. Bold: significant drop ($q{<}.05$). VLMs: answers naming the hand or the held object (blind author ratings). Models in the order of Table~\ref{tab:bias}.}
+\label{tab:erasure}
+\end{table}

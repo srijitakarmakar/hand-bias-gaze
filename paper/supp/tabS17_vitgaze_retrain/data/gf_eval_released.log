@@ -1,0 +1,4 @@
+== released (pretrained/gazefollow.pth) Fri Nov 13 02:23:17 PM EST 2026
+  return old_import(name, globals, locals, fromlist=fromlist, level=level)
+|AUC   |min dist|avg dist|
+|0.9493|0.0470  |0.1050  |
