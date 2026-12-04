@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, the GWI annotations or the human data, please cite the paper below."
+title: "Code and data for: Models, but Not Humans, Show a Hand Bias in Gaze Target Estimation"
+type: software
+authors:
+  - family-names: Karmakar
+    given-names: Srijita
+    affiliation: "University of California, Santa Barbara"
+  - family-names: Wen
+    given-names: Ziqi
+    affiliation: "University of California, Santa Barbara"
+  - family-names: Eckstein
+    given-names: Miguel P.
+    affiliation: "University of California, Santa Barbara"
+repository-code: "https://github.com/srijitakarmakar/hand-bias-gaze"
+license: MIT
+version: "1.0"
+keywords:
+  - gaze target estimation
+  - gaze following
+  - shortcut learning
+  - human-model comparison
+preferred-citation:
+  type: article
+  title: "Models, but Not Humans, Show a Hand Bias in Gaze Target Estimation"
+  authors:
+    - family-names: Karmakar
+      given-names: Srijita
+    - family-names: Wen
+      given-names: Ziqi
+    - family-names: Eckstein
+      given-names: Miguel P.
+  journal: "arXiv preprint arXiv:2612.04780"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.04780"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.04780"
