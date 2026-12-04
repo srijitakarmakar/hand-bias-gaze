@@ -2,7 +2,7 @@
 
 
 <p align="center">
-<b>Paper</b> (arXiv link coming soon) &nbsp;|&nbsp; <b>GWI</b>: held out, <a href="data/README.md">evaluation on request</a> &nbsp;|&nbsp; <a href="tools/handbias_check"><b>Test your model</b></a> &nbsp;|&nbsp; <a href="#citation"><b>Citation</b></a>
+<a href="https://arxiv.org/abs/2612.04780"><b>Paper (arXiv)</b></a> &nbsp;|&nbsp; <b>GWI</b>: held out, <a href="data/README.md">evaluation on request</a> &nbsp;|&nbsp; <a href="tools/handbias_check"><b>Test your model</b></a> &nbsp;|&nbsp; <a href="#citation"><b>Citation</b></a>
 </p>
 
 <p align="center"><img src="docs/assets/teaser.png" alt="Gaze-LLE predicts the person's hand; humans do not" width="100%"></p>
@@ -147,8 +147,9 @@ If you use this code, the GWI dataset or the human data, please cite our paper:
 @article{karmakar2026handbias,
   title   = {Models, but Not Humans, Show a Hand Bias in Gaze Target Estimation},
   author  = {Karmakar, Srijita and Wen, Ziqi and Eckstein, Miguel P.},
-  journal = {arXiv preprint},
-  year    = {2026}
+  journal = {arXiv preprint arXiv:2612.04780},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.04780}
 }
 ```
 
