@@ -5,7 +5,7 @@
 <a href="https://arxiv.org/abs/2612.04780"><b>Paper (arXiv)</b></a> &nbsp;|&nbsp; <b>GWI</b>: held out, <a href="data/README.md">evaluation on request</a> &nbsp;|&nbsp; <a href="tools/handbias_check"><b>Test your model</b></a> &nbsp;|&nbsp; <a href="#citation"><b>Citation</b></a>
 </p>
 
-<p align="center"><a href="https://arxiv.org/abs/2612.04780"><img src="https://img.shields.io/badge/arXiv-2612.04780-b31b1b.svg" alt="arXiv"></a> <a href="https://doi.org/10.5281/zenodo.24840241"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24840241.svg" alt="DOI"></a></p>
+<p align="center"><a href="https://arxiv.org/abs/2612.04780"><img src="https://img.shields.io/badge/arXiv-2612.04780-b31b1b.svg" alt="arXiv"></a> <a href="https://doi.org/10.5281/zenodo.24840241"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24840241.svg" alt="DOI"></a> <a href="https://huggingface.co/papers/2612.04780"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Paper-yellow" alt="Hugging Face paper page"></a></p>
 
 <p align="center"><img src="docs/assets/teaser.png" alt="Gaze-LLE predicts the person's hand; humans do not" width="100%"></p>
 
