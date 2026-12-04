@@ -5,6 +5,8 @@
 <a href="https://arxiv.org/abs/2612.04780"><b>Paper (arXiv)</b></a> &nbsp;|&nbsp; <b>GWI</b>: held out, <a href="data/README.md">evaluation on request</a> &nbsp;|&nbsp; <a href="tools/handbias_check"><b>Test your model</b></a> &nbsp;|&nbsp; <a href="#citation"><b>Citation</b></a>
 </p>
 
+<p align="center"><a href="https://arxiv.org/abs/2612.04780"><img src="https://img.shields.io/badge/arXiv-2612.04780-b31b1b.svg" alt="arXiv"></a> <a href="https://doi.org/10.5281/zenodo.24840241"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24840241.svg" alt="DOI"></a></p>
+
 <p align="center"><img src="docs/assets/teaser.png" alt="Gaze-LLE predicts the person's hand; humans do not" width="100%"></p>
 
 Gaze target estimation models often predict the gazer's **hand** rather than the true gaze target. Human observers do not.
@@ -150,6 +152,20 @@ If you use this code, the GWI dataset or the human data, please cite our paper:
   journal = {arXiv preprint arXiv:2612.04780},
   year    = {2026},
   url     = {https://arxiv.org/abs/2612.04780}
+}
+```
+
+To cite the code itself (release v1.0, archived on Zenodo):
+
+```bibtex
+@software{karmakar2026handbias_code,
+  title     = {Code and data for: Models, but Not Humans, Show a Hand Bias in Gaze Target Estimation},
+  author    = {Karmakar, Srijita and Wen, Ziqi and Eckstein, Miguel P.},
+  year      = {2026},
+  version   = {v1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24840241},
+  url       = {https://doi.org/10.5281/zenodo.24840241}
 }
 ```
 

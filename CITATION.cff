@@ -6,15 +6,19 @@ authors:
   - family-names: Karmakar
     given-names: Srijita
     affiliation: "University of California, Santa Barbara"
+    orcid: "https://orcid.org/0000-0003-2319-1797"
   - family-names: Wen
     given-names: Ziqi
     affiliation: "University of California, Santa Barbara"
   - family-names: Eckstein
     given-names: Miguel P.
     affiliation: "University of California, Santa Barbara"
+    orcid: "https://orcid.org/0000-0002-5528-355X"
 repository-code: "https://github.com/srijitakarmakar/hand-bias-gaze"
 license: MIT
 version: "1.0"
+doi: "10.5281/zenodo.24840241"
+date-released: 2026-12-04
 keywords:
   - gaze target estimation
   - gaze following
@@ -33,6 +37,7 @@ preferred-citation:
   journal: "arXiv preprint arXiv:2612.04780"
   year: 2026
   url: "https://arxiv.org/abs/2612.04780"
+  doi: "10.48550/arXiv.2612.04780"
   identifiers:
     - type: other
       value: "arXiv:2612.04780"
